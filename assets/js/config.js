@@ -18,8 +18,8 @@ window.SITE = {
   // label: 화면에 보이는 글자, url: 이동할 주소
   // newTab: true 면 새 탭에서 열림
   links: [
-    { label: "Email↗", url: "mailto:"jinhanwoo3_@naver.com", newTab: false },
-    { label: "Linkedin ↗", url: "www.linkedin.com/in/jinwoo-han-gkswlz0320", newTab: true },
+    { label: "Email↗", url: "mailto:jinhanwoo3_@naver.com", newTab: false },
+    { label: "Linkedin ↗", url: "https://www.linkedin.com/in/jinwoo-han-gkswlz0320", newTab: true },
     { label: "Resume ↗", url: "assets/files/resume.pdf", newTab: true },
   ],
 
@@ -27,7 +27,7 @@ window.SITE = {
   nav: [
     { label: "About", url: "index.html" },
     { label: "Work", url: "works.html" },
-    { label: "Contact", url: "mailto:your-email@example.com" },
+    { label: "Contact", url: "mailto:jinhanwoo3_@naver.com" },
   ],
 
   // 메인의 "Selected Works" 영역
