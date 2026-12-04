@@ -417,7 +417,7 @@ video {
 .p-section {
   margin-top: 110px;
 }
-.p-section > * + * {
+.p-main .p-section > * + * {
   margin-top: 20px;
 }
 /* 라벨 → (제목 | 본문) — 간격 20 */
