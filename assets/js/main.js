@@ -122,6 +122,8 @@
   }
 
   function renderBlock(b) {
+    // 섹션 중간에 들어가는 텍스트 묶음: { text: { label, heading, body, stack } }
+    if (b.text) return textBlock(b.text, " p-text--inline");
     if (b.grid) {
       const tpl = b.template ? `grid-template-columns:${esc(b.template)};` : `--cols:${b.cols || b.grid.length};`;
       const fig = (m) =>
@@ -154,20 +156,7 @@
   function renderSection(sec) {
     const hasText = sec.label || sec.heading || sec.body || sec.tags;
     return `<section class="p-section reveal">
-      ${
-        hasText
-          ? `<div class="p-text${sec.stack ? " p-text--stack" : ""}">
-              <div class="p-text__head">
-                ${sec.label ? `<p class="p-label">${esc(sec.label)}</p>` : ""}
-                ${sec.heading ? `<h2 class="p-heading">${nl2br(sec.heading)}</h2>` : ""}
-              </div>
-              <div class="p-text__body">
-                ${paras(sec.body)}
-                ${sec.tags ? `<p class="p-tags">${sec.tags.map(esc).join(" ")}</p>` : ""}
-              </div>
-            </div>`
-          : ""
-      }
+      ${hasText ? textBlock(sec) : ""}
       ${(sec.media || []).map(renderBlock).join("")}
     </section>`;
   }
@@ -190,25 +179,47 @@
         <figure class="p-hero">${mediaEl(d.hero ? { src: d.hero, alt: p.title } : { height: 538 })}</figure>
         <header class="p-header">
           <div class="p-header__intro">
-            <h1 class="p-title">${esc(p.title)}</h1>
-            <p class="p-subtitle">${esc(d.subtitle || p.subtitle)}</p>
+            <div class="p-titles">
+              <h1 class="p-title">${esc(p.title)}</h1>
+              <p class="p-subtitle">${esc(d.subtitle || p.subtitle)}</p>
+            </div>
             ${d.description ? `<p class="p-desc">${nl2br(d.description)}</p>` : ""}
+            ${meta.some((m) => m.intro) ? `<dl class="p-meta p-meta--intro">${metaHtml(meta.filter((m) => m.intro))}</dl>` : ""}
           </div>
-          <dl class="p-meta">
-            ${meta
-              .map(
-                (m) =>
-                  `<div${m.full ? ' class="is-full"' : ""}><dt>${esc(m.label)}</dt><dd>${
-                    m.href ? `<a class="u-link p-meta__link" href="${esc(m.href)}" target="_blank" rel="noopener noreferrer">${nl2br(m.value)}</a>` : nl2br(m.value)
-                  }</dd></div>`
-              )
-              .join("")}
-          </dl>
+          <dl class="p-meta">${metaHtml(meta.filter((m) => !m.intro))}</dl>
         </header>
         ${(d.sections || []).map(renderSection).join("")}
         <nav class="p-next">${nextLink(p)}</nav>
       </article>`;
     setupReveal();
+  }
+
+  // 정보 항목: full(한 줄 전체), intro(왼쪽 소개 아래), note(작은 보조 설명), href(링크)
+  function metaHtml(list) {
+    return list
+      .map(
+        (m) =>
+          `<div${m.full ? ' class="is-full"' : ""}><dt>${esc(m.label)}</dt><dd>${
+            m.href
+              ? `<a class="u-link p-meta__link" href="${esc(m.href)}" target="_blank" rel="noopener noreferrer">${nl2br(m.value)}</a>`
+              : nl2br(m.value)
+          }${m.note ? `<span class="p-meta__note">${nl2br(m.note)}</span>` : ""}</dd></div>`
+      )
+      .join("");
+  }
+
+  function textBlock(sec, extra = "") {
+    const gap = sec.stack && sec.gap !== undefined ? ` style="gap:${Number(sec.gap)}px"` : "";
+    return `<div class="p-text${sec.stack ? " p-text--stack" : ""}${extra}"${gap}>
+      <div class="p-text__head">
+        ${sec.label ? `<p class="p-label">${esc(sec.label)}</p>` : ""}
+        ${sec.heading ? `<h2 class="p-heading">${nl2br(sec.heading)}</h2>` : ""}
+      </div>
+      <div class="p-text__body">
+        ${paras(sec.body)}
+        ${sec.tags ? `<p class="p-tags">${sec.tags.map(esc).join(" ")}</p>` : ""}
+      </div>
+    </div>`;
   }
 
   function nextLink(p) {

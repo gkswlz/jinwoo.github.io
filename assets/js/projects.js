@@ -97,6 +97,7 @@ window.PROJECTS = [
         },
         {
           stack: true,
+          gap: 0,
           heading: "AI Assistant Variation",
           tags: ["#Calm", "#Seamless", "#Connected", "#Trustworthy", "#Fluid"],
           media: [{ src: "assets/images/flov/ai-variation.jpg", alt: "AI assistant form variations" }],
@@ -180,28 +181,19 @@ window.PROJECTS = [
       description:
         "Haios proposes a new mobility experience for socially minded Gen Z, enabling natural connections with new people and immersive leisure activities. An adaptable interior and mode-based OS shift between solo and group activities, balancing personal space with social connection on the move.",
       meta: [
+        { label: "Video", value: "Motion & introduction film ↗", href: "https://drive.google.com/drive/folders/1nR1zL7b0dfc2OhP3G_cLsm8QvIW3chjN?usp=sharing", intro: true },
         { label: "Date", value: "2026.03~2026.10" },
-        { label: "Tools", value: "After Effects, Blender" },
-        { label: "Project member", value: "Team Project (3) · 1 Transportation, 2 UX/UI", full: true },
-        { label: "Contribution", value: "UX/UI Designer · Overall 33.3%\n50% of planning, research, interior UX, circular-display UX/UI and GUI design", full: true },
-        { label: "Video", value: "Motion & introduction film ↗", href: "https://drive.google.com/drive/folders/1nR1zL7b0dfc2OhP3G_cLsm8QvIW3chjN?usp=sharing", full: true },
+        { label: "Project member", value: "Team Project (3) · 1 Interior, 2 UX/UI", full: true },
+        { label: "Contribution", value: "UX/UI Designer · Overall 33.3%", note: "50% of planning, research, interior UX,\ncircular-display UX/UI and GUI design", full: true },
       ],
       sections: [
         {
           label: "Background",
+          stack: true,
           heading: "Gen Z prefers loose connections.\nOur focus: outdoor leisure groups",
-          body: [
-            "Loose connections center on being ‘apart yet together’: flexible relationships built around shared goals and needs, rather than emotional bonds or ongoing interaction.",
-            "Among various social groups, we focused on outdoor leisure groups. These groups travel beyond the city to beaches, mountains, and ski resorts to enjoy leisure activities.",
-          ],
+          body: "Loose connections center on being ‘apart yet together’: flexible relationships built around shared goals and needs, rather than emotional bonds or ongoing interaction. Among various social groups, we focused on outdoor leisure groups. These groups travel beyond the city to beaches, mountains, and ski resorts to enjoy leisure activities.",
           media: [
-            {
-              ratio: "718/567",
-              grid: [
-                { src: "assets/images/haios/bg-spatial.jpg", alt: "Flexible vehicle interior", caption: "<b>Spatial Flexibility in Mobility</b>\nAutonomous driving transforms the vehicle into a space for various experiences." },
-                { src: "assets/images/haios/bg-social.jpg", alt: "Group of people socializing", caption: "<b>Gen Z, seeking Socializing</b>\nTogether yet apart, Gen Z seeks to socialize with strangers." },
-              ],
-            },
+            { src: "assets/images/haios/bg-cards.jpg", alt: "Spatial flexibility in mobility · Gen Z seeking socializing" },
             { src: "assets/images/haios/bg-diagram.jpg", alt: "Companion, purpose and needs map of outdoor leisure groups" },
           ],
         },
@@ -209,16 +201,7 @@ window.PROJECTS = [
           label: "Interior",
           heading: "New Composition\nof Interior",
           body: "Seamless transition between Group and Personal modes. Swivel seats gather four passengers around a circular display, or turn them toward their own window for time alone.",
-          media: [
-            {
-              ratio: "966/511",
-              rounded: true,
-              grid: [
-                { src: "assets/images/haios/mode-group.jpg", alt: "Group mode seat layout", caption: "Group Mode" },
-                { src: "assets/images/haios/mode-personal.jpg", alt: "Personal mode seat layout", caption: "Personal Mode" },
-              ],
-            },
-          ],
+          media: [{ src: "assets/images/haios/mode.jpg", alt: "Interior with four swivel seats around the circular display" }],
         },
         {
           label: "Interior",
@@ -227,29 +210,16 @@ window.PROJECTS = [
             "Common Tab — Unify controls with a shared interface. To keep interactions simple and prevent conflicts among four users, each pair shares a single tab for key controls.",
             "Personal Panel — Private content at the ideal viewing angle. Dedicated personal panels let each user view private information and essential content at an optimal angle from their seat.",
           ],
-          media: [
-            { src: "assets/images/haios/table.jpg", alt: "Interaction table with circular display", maxWidth: "760px" },
-            {
-              ratio: "666/375",
-              rounded: true,
-              grid: [
-                { src: "assets/images/haios/table-common.jpg", alt: "Common tab", caption: "Common Tab" },
-                { src: "assets/images/haios/table-panel.jpg", alt: "Personal panel", caption: "Personal Panel" },
-              ],
-            },
-          ],
+          media: [{ src: "assets/images/haios/table.jpg", alt: "Interaction table: common tab and personal panel" }],
         },
         {
           label: "Concept",
           heading: "Apart Yet Together",
-          body: [
-            "Inspired by an interior where four people gather around a circular display to share an experience or enjoy time alone, the symbol uses five circles that morph, merge, and separate.",
-            "A circular halftone pattern extends this visual language across the graphics, creating a cohesive identity.",
-          ],
+          body: "Inspired by an interior where four people gather around a circular display to share an experience or enjoy time alone, the symbol uses five circles that morph, merge, and separate. A circular halftone pattern extends this visual language across the graphics, creating a cohesive identity.",
           media: [
-            { src: "assets/images/haios/logo.jpg", alt: "Haios logo", maxWidth: "380px" },
+            { src: "assets/images/haios/concept-logo.jpg", alt: "Haios logo" },
             {
-              template: "1.77fr 1.29fr 1.48fr",
+              template: "358fr 261fr 299fr",
               grid: [
                 { src: "assets/images/haios/concept-interior.jpg", alt: "L4 interior composition", caption: "L4 composition inspired logo" },
                 { src: "assets/images/haios/concept-symbol.jpg", alt: "Five-circle symbol on grid", caption: "Symbol grid" },
@@ -261,16 +231,7 @@ window.PROJECTS = [
         {
           label: "Brand",
           heading: "Key Color & Typeface",
-          body: "Main typeface — Funnel Display\nSub typeface — Pretendard",
-          media: [
-            {
-              swatches: [
-                { name: "Key Color 01", hex: "#5E79FF" },
-                { name: "Key Color 02", hex: "#763CFF" },
-                { name: "Key Color 03", hex: "#A256DF" },
-              ],
-            },
-          ],
+          media: [{ src: "assets/images/haios/brand.jpg", alt: "Key colors #5E79FF, #763CFF, #A256DF · Funnel Display, Pretendard" }],
         },
         {
           label: "Explore",
@@ -278,7 +239,7 @@ window.PROJECTS = [
           body: "They can access Haios AI anytime through an AI button for activity-based recommendations and route adjustments.",
           media: [
             {
-              template: "1.05fr 1.65fr",
+              template: "365fr 572fr",
               rounded: true,
               grid: [
                 { src: "assets/images/haios/ai-01.jpg", alt: "AI button and voice request" },
@@ -291,16 +252,7 @@ window.PROJECTS = [
           label: "Explore",
           heading: "Immersive Exploration",
           body: "They can seamlessly switch between 2D and 3D views to explore recommended locations more immersively, with real-time weather conditions and realistic views.",
-          media: [
-            {
-              ratio: "1292/722",
-              rounded: true,
-              grid: [
-                { src: "assets/images/haios/explore-2d.jpg", alt: "2D map view", caption: "2D View" },
-                { src: "assets/images/haios/explore-3d.jpg", alt: "3D terrain view", caption: "3D View" },
-              ],
-            },
-          ],
+          media: [{ src: "assets/images/haios/explore.jpg", alt: "2D to 3D map on the circular display" }],
         },
         {
           label: "Explore",
@@ -308,13 +260,21 @@ window.PROJECTS = [
           body: "Once the route is finalized, they can preview the journey through a simulation before reaching their destination.",
           media: [
             {
-              template: "1.66fr 0.53fr",
+              template: "710fr 227fr",
               rounded: true,
               grid: [
                 { src: "assets/images/haios/route-01.jpg", alt: "Route on circular display" },
                 { src: "assets/images/haios/route-02.jpg", alt: "Route simulation" },
               ],
             },
+            {
+              text: {
+                label: "Explore",
+                heading: "Expanding into\nMore Activities",
+                body: "Haios supports a wide range of activities, such as snowboarding to surfing, providing tailored information for each.",
+              },
+            },
+            { src: "assets/images/haios/expand.jpg", alt: "Snowboarding and surfing content on the circular display" },
           ],
         },
         {
@@ -322,15 +282,15 @@ window.PROJECTS = [
           heading: "Personalized Relaxation",
           body: "Pressing the PUI button on the seat activates Personal Mode, giving passengers a moment to relax in their own space. The content shifts from the circular display to the window UI, so passengers can continue viewing it there.",
           media: [
-            { src: "assets/images/haios/personal-01.jpg", rounded: true, alt: "Window UI in personal mode" },
             {
-              ratio: "726/539",
+              ratio: "938/697",
               rounded: true,
               grid: [
                 { src: "assets/images/haios/personal-02.jpg", alt: "PUI button on the seat", caption: "PUI button on the seat" },
-                { src: "assets/images/haios/personal-03.jpg", alt: "Seat turned to personal mode", caption: "Seat in Personal Mode" },
+                { src: "assets/images/haios/personal-03.jpg", alt: "Swivel seat in personal mode", caption: "Swivel Seat in Personal Mode" },
               ],
             },
+            { src: "assets/images/haios/personal-01.jpg", rounded: true, alt: "Window UI in personal mode" },
           ],
         },
         {
@@ -357,36 +317,25 @@ window.PROJECTS = [
       description:
         "FRA:ME treats the vehicle body as a platform, letting users reconfigure partitions, seats, the front passenger area, and other elements as modules.",
       meta: [
+        { label: "Industry Partner", value: "Kia Worldwide", intro: true },
         { label: "Date", value: "2025.09~2025.12" },
-        { label: "Industry Partner", value: "Kia Worldwide" },
-        { label: "Project member", value: "Team Project (3) · 1 Transportation, 1 Product, 1 UX/UI", full: true },
-        { label: "Contribution", value: "Team Leader, Sole UX/UI Designer · Overall 33.3%\nLed the project from initial planning; 100% of PBV UX scenarios, customization app and IVI UX/UI design, and prototyping", full: true },
+        { label: "Project member", value: "Team Project (3) · 1 Interior, 1 Product, 1 UX/UI", full: true },
+        { label: "Contribution", value: "Team Leader, Sole UX/UI Designer · Overall 33.3%", note: "Led the project from initial planning;\n100% of PBV UX scenarios, customization app and IVI UX/UI design, and prototyping", full: true },
       ],
       sections: [
         {
           label: "What if",
           heading: "An Expansion Platform\nwithin the Existing PV5",
-          body: [
-            "What if you could arrange your vehicle for each purpose, just as you furnish a home? What if you could assemble and disassemble smaller interior units, rather than replace the vehicle or rear module?",
-            "Not a new vehicle, but an expansion platform for versatile layouts within the existing PV5 — a Frame Wall and interior modules that can be purchased for long-term use or rented for project-based use.",
-          ],
-          media: [{ src: "assets/images/frame/direction.jpg", alt: "Existing PV5 structure + Frame Wall + interior modules" }],
+          body: "Not a new vehicle, but an expansion platform for versatile layouts within the existing PV5\n— Frame Wall and interior modules that can be purchased for long-term use or rented for project-based use.",
+          media: [{ src: "assets/images/frame/whatif.jpg", alt: "What if questions, future direction and PV5 + Frame Wall + modules structure" }],
         },
         {
           label: "Branding",
-          heading: "Frame for Creator",
-          body: [
-            "“Frame” as a unit of film, and “Frame” as a modular structure.",
-            "The symbol is inspired by the forms of horizontal rail modules.",
-          ],
+          heading: "Logo&Symbol",
+          body: "“Frame” as a unit of film, and “Frame” as a modular structure.\nThe symbol is inspired by the forms of horizontal rail modules.",
           media: [
-            {
-              template: "926fr 925fr",
-              grid: [
-                { src: "assets/images/frame/logo.jpg", alt: "FRA:ME logo" },
-                { src: "assets/images/frame/symbol.jpg", alt: "FRA:ME symbol and app icon" },
-              ],
-            },
+            { src: "assets/images/frame/logo.jpg", alt: "FRA:ME logo and variations" },
+            { src: "assets/images/frame/symbol.jpg", alt: "FRA:ME symbol, app icon and rail module inspiration" },
             { src: "assets/images/frame/brand.jpg", alt: "Typeface and color system" },
           ],
         },
@@ -402,7 +351,7 @@ window.PROJECTS = [
           body: "Get a PBV layout tailored to your shoot using recommendations on Home.",
           media: [
             {
-              template: "556fr 1318fr",
+              template: "332fr 605fr",
               rounded: true,
               grid: [
                 { src: "assets/images/frame/scenario-01a.jpg", alt: "Home screen" },
