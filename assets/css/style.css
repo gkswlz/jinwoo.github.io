@@ -366,10 +366,10 @@ video {
   padding: 36px 0 0;
 }
 .p-title {
-  font-family: var(--font-display);
-  font-weight: 400;
+  font-family: var(--font-body);
+  font-weight: 500;
   font-size: 48px;
-  letter-spacing: -0.96px;
+  letter-spacing: -2px;
   line-height: 1.2;
 }
 .p-subtitle {
@@ -388,7 +388,6 @@ video {
   font-size: 16px;
   line-height: 1.6;
   letter-spacing: -0.32px;
-  opacity: 0.7;
 }
 .p-meta {
   display: grid;
@@ -402,6 +401,8 @@ video {
   font-weight: 500;
   font-size: 16px;
   letter-spacing: -0.32px;
+}
+.p-meta dt {
   opacity: 0.7;
 }
 .p-meta > div.is-full {
@@ -419,15 +420,19 @@ video {
 .p-section > * + * {
   margin-top: 20px;
 }
+/* 라벨 → (제목 | 본문) — 간격 20 */
 .p-text {
   display: grid;
-  grid-template-columns: 290px minmax(0, 1fr);
-  column-gap: 0;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
   padding: 0 0 32px;
 }
 .p-text__head {
-  display: flex;
-  flex-direction: column;
+  display: contents;
+}
+.p-text .p-label {
+  grid-column: 1 / -1;
 }
 .p-label {
   font-weight: 600;
@@ -436,15 +441,15 @@ video {
   opacity: 0.55;
 }
 .p-heading {
-  margin-top: 40px;
+  margin-top: 0;
   font-weight: 700;
   font-size: 24px;
   line-height: 1.25;
   letter-spacing: -0.48px;
 }
 .p-text__body {
-  padding-top: calc(14px * 1.2 + 40px);
-  max-width: 520px;
+  padding-top: 0;
+  max-width: 667px;
 }
 .p-text__body p {
   font-size: 16px;
@@ -783,11 +788,8 @@ video {
   .p-section {
     margin-top: 96px;
   }
-  .p-heading {
-    margin-top: 16px;
-  }
-  .p-text__body {
-    padding-top: 16px;
+  .p-text {
+    gap: 14px;
   }
   .b-grid {
     grid-template-columns: 1fr;
