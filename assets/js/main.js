@@ -107,9 +107,16 @@
   const paras = (b) => (Array.isArray(b) ? b : b ? [b] : []).map((t) => `<p>${nl2br(t)}</p>`).join("");
 
   function mediaEl(m, cls = "") {
-    if (!m || !m.src) return `<div class="ph ${cls}" style="aspect-ratio:957 / ${Number(m && m.height) || 538}"></div>`;
-    if (/\.(mp4|webm|mov)$/i.test(m.src)) {
-      return `<video class="${cls}" src="${esc(m.src)}" autoplay muted loop playsinline></video>`;
+    if (!m || (!m.src && !m.video)) {
+      const ratio = (m && m.ratio) || `957 / ${Number(m && m.height) || 538}`;
+      const bg = m && m.color ? `;background:${esc(m.color)}` : "";
+      return `<div class="ph ${cls}" style="aspect-ratio:${esc(ratio)}${bg}"></div>`;
+    }
+    // video: m.video (mp4) 이 있으면 영상, m.src 는 포스터(첫 화면) 이미지
+    const vsrc = m.video || (/\.(mp4|webm|mov)$/i.test(m.src) ? m.src : "");
+    if (vsrc) {
+      const poster = m.video && m.src ? ` poster="${esc(m.src)}"` : "";
+      return `<video class="${cls}" src="${esc(vsrc)}"${poster} autoplay muted loop playsinline></video>`;
     }
     return `<img class="${cls}" src="${esc(m.src)}" alt="${esc(m.alt || "")}" loading="lazy" />`;
   }
@@ -121,7 +128,9 @@
         `<figure>${b.ratio ? `<div class="b-ratio" style="aspect-ratio:${esc(b.ratio)}">${mediaEl(m)}</div>` : mediaEl(m)}${
           m.caption ? `<figcaption>${nl2br(m.caption)}</figcaption>` : ""
         }</figure>`;
-      return `<div class="b-grid${b.ratio ? " b-grid--fixed" : ""}${b.captions || b.grid.some((m) => m.caption) ? " b-grid--cap" : ""}" style="${tpl}">${b.grid
+      const cls = `b-grid${b.ratio ? " b-grid--fixed" : ""}${b.grid.some((m) => m.caption) ? " b-grid--cap" : ""}${b.rounded ? " is-rounded" : ""}`;
+      const al = b.align ? `align-items:${b.align === "bottom" ? "end" : b.align === "center" ? "center" : "start"};` : "";
+      return `<div class="${cls}" style="${tpl}${al}">${b.grid
         .map(fig)
         .join("")}</div>`;
     }
@@ -139,7 +148,7 @@
         .join("")}</ul>`;
     }
     const mw = b.maxWidth ? ` style="max-width:${esc(b.maxWidth)};margin-left:auto;margin-right:auto"` : "";
-    return `<figure class="b-image"${mw}>${mediaEl(b)}${b.caption ? `<figcaption>${nl2br(b.caption)}</figcaption>` : ""}</figure>`;
+    return `<figure class="b-image${b.rounded ? " is-rounded" : ""}"${mw}>${mediaEl(b)}${b.caption ? `<figcaption>${nl2br(b.caption)}</figcaption>` : ""}</figure>`;
   }
 
   function renderSection(sec) {
@@ -147,7 +156,7 @@
     return `<section class="p-section reveal">
       ${
         hasText
-          ? `<div class="p-text">
+          ? `<div class="p-text${sec.stack ? " p-text--stack" : ""}">
               <div class="p-text__head">
                 ${sec.label ? `<p class="p-label">${esc(sec.label)}</p>` : ""}
                 ${sec.heading ? `<h2 class="p-heading">${nl2br(sec.heading)}</h2>` : ""}
@@ -189,7 +198,7 @@
             ${meta
               .map(
                 (m) =>
-                  `<div><dt>${esc(m.label)}</dt><dd>${
+                  `<div${m.full ? ' class="is-full"' : ""}><dt>${esc(m.label)}</dt><dd>${
                     m.href ? `<a class="u-link p-meta__link" href="${esc(m.href)}" target="_blank" rel="noopener noreferrer">${nl2br(m.value)}</a>` : nl2br(m.value)
                   }</dd></div>`
               )

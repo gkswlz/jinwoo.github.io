@@ -361,9 +361,9 @@ video {
 /* 제목 · 정보 */
 .p-header {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 385px;
-  column-gap: 32px;
-  padding: 36px 0 0 28px;
+  grid-template-columns: 460px 362px;
+  justify-content: space-between;
+  padding: 36px 0 0;
 }
 .p-title {
   font-family: var(--font-display);
@@ -392,7 +392,7 @@ video {
 }
 .p-meta {
   display: grid;
-  grid-template-columns: 160px 1fr;
+  grid-template-columns: 248px 1fr;
   row-gap: 40px;
   align-content: start;
   padding-top: 29px;
@@ -404,7 +404,7 @@ video {
   letter-spacing: -0.32px;
   opacity: 0.7;
 }
-.p-meta > div:last-child:nth-child(odd) {
+.p-meta > div.is-full {
   grid-column: 1 / -1;
 }
 .p-meta dd {
@@ -414,16 +414,16 @@ video {
 
 /* 본문 섹션 */
 .p-section {
-  margin-top: 160px;
+  margin-top: 110px;
 }
 .p-section > * + * {
-  margin-top: 24px;
+  margin-top: 20px;
 }
 .p-text {
   display: grid;
   grid-template-columns: 290px minmax(0, 1fr);
   column-gap: 0;
-  padding: 0 48px 32px;
+  padding: 0 0 32px;
 }
 .p-text__head {
   display: flex;
@@ -477,7 +477,8 @@ video {
 .b-grid {
   display: grid;
   grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
-  gap: 24px;
+  gap: 20px;
+  align-items: start;
 }
 .b-grid figure {
   overflow: hidden;
@@ -528,13 +529,38 @@ video {
   font-weight: 500;
 }
 
+/* 둥근 모서리 이미지 (rounded: true) */
+.p-main .is-rounded img,
+.p-main .is-rounded video,
+.p-main .is-rounded .ph,
+.p-main .is-rounded .b-ratio {
+  border-radius: 14px;
+}
+.p-main figure video {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 라벨 없이 제목·태그를 세로로 쌓는 텍스트 */
+.p-text--stack {
+  display: block;
+}
+.p-text--stack .p-heading {
+  margin-top: 0;
+}
+.p-text--stack .p-text__body {
+  padding-top: 0;
+  max-width: none;
+}
+
 /* 계단식 카드 (Figma Background 섹션) */
 .b-stagger {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 13px;
   align-items: start;
-  padding: 0 28px 148px;
+  padding: 0 28px 56px;
 }
 .b-stagger figure {
   overflow: hidden;
@@ -555,7 +581,7 @@ video {
   position: relative;
   display: grid;
   place-items: center;
-  min-height: 560px;
+  min-height: 334px;
   padding: 80px 40px;
   background-size: cover;
   background-position: center;
@@ -571,13 +597,16 @@ video {
 }
 .b-statement h3 {
   font-weight: 700;
-  font-size: 32px;
-  letter-spacing: -0.64px;
+  font-size: 26px;
+  letter-spacing: -0.52px;
+}
+.b-statement h3 + p {
+  margin-top: 24px;
 }
 .b-statement p {
-  max-width: 520px;
-  margin: 24px auto 0;
-  font-size: 17px;
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 16px;
   line-height: 1.6;
   opacity: 0.9;
 }
@@ -616,7 +645,7 @@ video {
 
 /* 다음 프로젝트 */
 .p-next {
-  margin: 160px 0 0;
+  margin: 110px 0 0;
   padding: 48px 0 140px;
   border-top: 0.8px solid var(--line);
 }

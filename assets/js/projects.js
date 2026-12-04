@@ -55,7 +55,8 @@ window.PROJECTS = [
       meta: [
         { label: "Date", value: "2024.09~2024.12" },
         { label: "Project member", value: "Personal Project" },
-        { label: "Contribution", value: "Planning & Research 20%\nUXUI Design 100%" },
+        { label: "Contribution", value: "Planning & Research 100%\nUXUI Design 100%" },
+        { label: "Project member", value: "Personal Project" },
       ],
       sections: [
         {
@@ -74,30 +75,28 @@ window.PROJECTS = [
               statement: {
                 bg: "assets/images/flov/we-need.jpg",
                 heading: "We need",
-                body: [
-                  "Users need a safe and efficient way to manage both primary and side-work tasks while on the move.",
-                  "Our service delivers seamless task switching and store management through an AI Co-Pilot integrated into the vehicle’s IVI dashboard.",
-                ],
+                body: "Users need a safe and efficient way to manage both primary and side-work tasks while on the move.\nOur service delivers seamless task switching and store management through an\nAI Co-Pilot integrated into the vehicle’s IVI dashboard.",
               },
             },
           ],
         },
         {
-          label: "Concept",
+          label: "Visual Concept",
           heading: "Seamless and Interactive",
           body: "The AI Assistant of FLOV is inspired by the flexible movement and organic form of jellyfish. A jellyfish glides naturally with the flow without forcing direction, reflecting the role of an AI that gently accompanies the user throughout their day.",
           media: [
             {
-              ratio: "1/1",
+              template: "406fr 531fr",
               grid: [
                 { src: "assets/images/flov/concept-jellyfish.jpg", alt: "Jellyfish reference" },
-                { src: "assets/images/flov/concept-orb.jpg", alt: "FLOV AI assistant orb" },
+                // 영상으로 바꾸려면: video: "assets/videos/flov/orb.mp4"
+                { src: "assets/images/flov/concept-orb.jpg", video: "", alt: "FLOV AI assistant orb" },
               ],
             },
           ],
         },
         {
-          label: "Concept",
+          stack: true,
           heading: "AI Assistant Variation",
           tags: ["#Calm", "#Seamless", "#Connected", "#Trustworthy", "#Fluid"],
           media: [{ src: "assets/images/flov/ai-variation.jpg", alt: "AI assistant form variations" }],
@@ -108,18 +107,11 @@ window.PROJECTS = [
           body: "FLOV’s color system is inspired by the calm layers and subtle light shifts of the deep sea. The gradient that moves from bright, watery hues to deep navy visually conveys a sense of stability, focus, and continuity without disrupting the user’s daily flow.",
           media: [
             {
-              ratio: "1/1",
+              align: "bottom",
               grid: [
                 { src: "assets/images/flov/color-gradient.jpg", alt: "FLOV gradient with four key colors" },
-                { src: "assets/images/flov/color-wave.jpg", alt: "Deep-sea wave graphic" },
-              ],
-            },
-            {
-              swatches: [
-                { name: "Color 01", hex: "#DBEBFF" },
-                { name: "Color 02", hex: "#A5BCD9" },
-                { name: "Color 03", hex: "#486181" },
-                { name: "Color 04", hex: "#080D15" },
+                // 영상으로 바꾸려면: video: "assets/videos/flov/wave.mp4"
+                { src: "assets/images/flov/color-wave.jpg", video: "", alt: "Deep-sea wave motion" },
               ],
             },
           ],
@@ -134,7 +126,7 @@ window.PROJECTS = [
           label: "Scenario 01",
           heading: "Routine-Aware Start",
           body: "When the user gets into the vehicle, FLOV’s AI Co-Pilot automatically initiates a morning briefing and asks whether to open the unmanned store.",
-          media: [{ src: "assets/images/flov/scenario-01.jpg", alt: "Morning briefing on the IVI dashboard" }],
+          media: [{ src: "assets/images/flov/scenario-01.jpg", rounded: true, alt: "Morning briefing on the IVI dashboard" }],
         },
         {
           label: "Scenario 02",
@@ -143,13 +135,29 @@ window.PROJECTS = [
             "What the user naturally says while driving is recognized by the AI in real time and automatically converted into to-do list items.",
             "The generated tasks are instantly reflected in the calendar, allowing the schedule to be managed automatically.",
           ],
-          media: [{ src: "assets/images/flov/scenario-02.jpg", alt: "Voice input, task generation and daily to-do list" }],
+          media: [
+            // 영상으로 바꾸려면: video: "assets/videos/flov/text-to-task.mp4"
+            { src: "assets/images/flov/scenario-02a.jpg", video: "", rounded: true, alt: "Voice input on the IVI dashboard" },
+            { src: "assets/images/flov/scenario-02b.jpg", rounded: true, alt: "Voice input, task generation and daily to-do list" },
+          ],
         },
         {
           label: "Scenario 03",
           heading: "Store Control\nThrough IoT Integration",
           body: "IoT-based store integration allows users to intuitively monitor and control their shop directly from the vehicle dashboard. Lighting, music, door locks, HVAC, and CCTV can all be managed in real time while on the move, enabling seamless store operation from anywhere.",
-          media: [{ src: "assets/images/flov/scenario-03.jpg", alt: "Store control on dashboard and mobile" }],
+          media: [
+            { src: "assets/images/flov/scenario-03.jpg", rounded: true, alt: "Store control on the dashboard" },
+            {
+              template: "433fr 504fr",
+              align: "center",
+              rounded: true,
+              grid: [
+                { src: "assets/images/flov/scenario-03-mobile.jpg", alt: "Store control on mobile" },
+                // 피그마의 흰색 빈 박스 — 이미지/영상이 정해지면 src 또는 video 를 넣으세요
+                { ratio: "504 / 459", color: "#ffffff" },
+              ],
+            },
+          ],
         },
         {
           media: [{ src: "assets/images/flov/outro.jpg", alt: "FLOV IVI screens overview" }],
@@ -173,10 +181,10 @@ window.PROJECTS = [
         "Haios proposes a new mobility experience for socially minded Gen Z, enabling natural connections with new people and immersive leisure activities. An adaptable interior and mode-based OS shift between solo and group activities, balancing personal space with social connection on the move.",
       meta: [
         { label: "Date", value: "2026.03~2026.10" },
-        { label: "Project member", value: "Team Project (3)\n1 Transportation, 2 UX/UI" },
-        { label: "Contribution", value: "UX/UI Designer · Overall 33.3%\n50% of planning, research, interior UX,\ncircular-display UX/UI and GUI design" },
         { label: "Tools", value: "After Effects, Blender" },
-        { label: "Video", value: "Motion & introduction film ↗", href: "https://drive.google.com/drive/folders/1nR1zL7b0dfc2OhP3G_cLsm8QvIW3chjN?usp=sharing" },
+        { label: "Project member", value: "Team Project (3) · 1 Transportation, 2 UX/UI", full: true },
+        { label: "Contribution", value: "UX/UI Designer · Overall 33.3%\n50% of planning, research, interior UX, circular-display UX/UI and GUI design", full: true },
+        { label: "Video", value: "Motion & introduction film ↗", href: "https://drive.google.com/drive/folders/1nR1zL7b0dfc2OhP3G_cLsm8QvIW3chjN?usp=sharing", full: true },
       ],
       sections: [
         {
@@ -204,6 +212,7 @@ window.PROJECTS = [
           media: [
             {
               ratio: "966/511",
+              rounded: true,
               grid: [
                 { src: "assets/images/haios/mode-group.jpg", alt: "Group mode seat layout", caption: "Group Mode" },
                 { src: "assets/images/haios/mode-personal.jpg", alt: "Personal mode seat layout", caption: "Personal Mode" },
@@ -222,6 +231,7 @@ window.PROJECTS = [
             { src: "assets/images/haios/table.jpg", alt: "Interaction table with circular display", maxWidth: "760px" },
             {
               ratio: "666/375",
+              rounded: true,
               grid: [
                 { src: "assets/images/haios/table-common.jpg", alt: "Common tab", caption: "Common Tab" },
                 { src: "assets/images/haios/table-panel.jpg", alt: "Personal panel", caption: "Personal Panel" },
@@ -269,6 +279,7 @@ window.PROJECTS = [
           media: [
             {
               template: "1.05fr 1.65fr",
+              rounded: true,
               grid: [
                 { src: "assets/images/haios/ai-01.jpg", alt: "AI button and voice request" },
                 { src: "assets/images/haios/ai-02.jpg", alt: "AI recommending spots on the circular display" },
@@ -283,6 +294,7 @@ window.PROJECTS = [
           media: [
             {
               ratio: "1292/722",
+              rounded: true,
               grid: [
                 { src: "assets/images/haios/explore-2d.jpg", alt: "2D map view", caption: "2D View" },
                 { src: "assets/images/haios/explore-3d.jpg", alt: "3D terrain view", caption: "3D View" },
@@ -297,6 +309,7 @@ window.PROJECTS = [
           media: [
             {
               template: "1.66fr 0.53fr",
+              rounded: true,
               grid: [
                 { src: "assets/images/haios/route-01.jpg", alt: "Route on circular display" },
                 { src: "assets/images/haios/route-02.jpg", alt: "Route simulation" },
@@ -309,9 +322,10 @@ window.PROJECTS = [
           heading: "Personalized Relaxation",
           body: "Pressing the PUI button on the seat activates Personal Mode, giving passengers a moment to relax in their own space. The content shifts from the circular display to the window UI, so passengers can continue viewing it there.",
           media: [
-            { src: "assets/images/haios/personal-01.jpg", alt: "Window UI in personal mode" },
+            { src: "assets/images/haios/personal-01.jpg", rounded: true, alt: "Window UI in personal mode" },
             {
               ratio: "726/539",
+              rounded: true,
               grid: [
                 { src: "assets/images/haios/personal-02.jpg", alt: "PUI button on the seat", caption: "PUI button on the seat" },
                 { src: "assets/images/haios/personal-03.jpg", alt: "Seat turned to personal mode", caption: "Seat in Personal Mode" },
