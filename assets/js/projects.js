@@ -351,7 +351,86 @@ window.PROJECTS = [
     thumbnail: "assets/images/frame/thumbnail.jpg",
     cover: "assets/images/frame/cover.jpg",
     featured: true,
-    detail: { ...PLACEHOLDER_DETAIL },
+    detail: {
+      hero: "assets/images/frame/hero.jpg",
+      subtitle: "A PBV customization service for creators",
+      description:
+        "FRA:ME treats the vehicle body as a platform, letting users reconfigure partitions, seats, the front passenger area, and other elements as modules.",
+      meta: [
+        { label: "Date", value: "2025.09~2025.12" },
+        { label: "Industry Partner", value: "Kia Worldwide" },
+        { label: "Project member", value: "Team Project (3) · 1 Transportation, 1 Product, 1 UX/UI", full: true },
+        { label: "Contribution", value: "Team Leader, Sole UX/UI Designer · Overall 33.3%\nLed the project from initial planning; 100% of PBV UX scenarios, customization app and IVI UX/UI design, and prototyping", full: true },
+      ],
+      sections: [
+        {
+          label: "What if",
+          heading: "An Expansion Platform\nwithin the Existing PV5",
+          body: [
+            "What if you could arrange your vehicle for each purpose, just as you furnish a home? What if you could assemble and disassemble smaller interior units, rather than replace the vehicle or rear module?",
+            "Not a new vehicle, but an expansion platform for versatile layouts within the existing PV5 — a Frame Wall and interior modules that can be purchased for long-term use or rented for project-based use.",
+          ],
+          media: [{ src: "assets/images/frame/direction.jpg", alt: "Existing PV5 structure + Frame Wall + interior modules" }],
+        },
+        {
+          label: "Branding",
+          heading: "Frame for Creator",
+          body: [
+            "“Frame” as a unit of film, and “Frame” as a modular structure.",
+            "The symbol is inspired by the forms of horizontal rail modules.",
+          ],
+          media: [
+            {
+              template: "926fr 925fr",
+              grid: [
+                { src: "assets/images/frame/logo.jpg", alt: "FRA:ME logo" },
+                { src: "assets/images/frame/symbol.jpg", alt: "FRA:ME symbol and app icon" },
+              ],
+            },
+            { src: "assets/images/frame/brand.jpg", alt: "Typeface and color system" },
+          ],
+        },
+        {
+          label: "Module System",
+          heading: "4-Step Platform System",
+          body: "We defined a new 4-step platform system for detailed vehicle customization: adjust partitions, adjust seats, adjust the passenger-side IP, and move packages or edit small-module options.",
+          media: [{ src: "assets/images/frame/module.jpg", rounded: true, alt: "Four-step module system" }],
+        },
+        {
+          label: "UX Scenario 01",
+          heading: "Find the Right PBV\nfor Your Needs",
+          body: "Get a PBV layout tailored to your shoot using recommendations on Home.",
+          media: [
+            {
+              template: "556fr 1318fr",
+              rounded: true,
+              grid: [
+                { src: "assets/images/frame/scenario-01a.jpg", alt: "Home screen" },
+                { src: "assets/images/frame/scenario-01b.jpg", alt: "Purpose selection and recommended layout" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "UX Scenario 02",
+          heading: "Customize Your PBV Layout\nto Suit Your Purpose",
+          body: "Adjust module packages, partitions, and seating to your liking. You can also swap individual modules within each package.",
+          media: [{ src: "assets/images/frame/scenario-02.jpg", rounded: true, alt: "Packages, walls and seats customization screens" }],
+        },
+        {
+          label: "UX Scenario 03",
+          heading: "Plan Together\nwith Your Team",
+          body: "Invite teammates to add notes and build checklists. Keep shared checklists and notes so nothing is forgotten.",
+          media: [{ src: "assets/images/frame/scenario-03.jpg", rounded: true, alt: "Team invite, route notes and checklists" }],
+        },
+        {
+          label: "UX Scenario 04",
+          heading: "Fine-Tune Your PBV\non the Route",
+          body: "Add a Fra:me center to your route anytime to fine-tune your PBV for your needs. Access your route and PBV on your phone, in-car IVI, or tablet.",
+          media: [{ src: "assets/images/frame/scenario-04.jpg", rounded: true, alt: "Route with Fra:me center on phone and IVI" }],
+        },
+      ],
+    },
   },
   {
     slug: "strm",
