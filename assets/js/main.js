@@ -6,8 +6,27 @@
   const esc = (s) =>
     String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-  const linkAttrs = (l) =>
-    `href="${esc(l.url)}"` + (l.newTab ? ' target="_blank" rel="noopener noreferrer"' : "");
+  // 이메일 링크: Apple 기기(iPhone·iPad·Mac)·Android → 기본 메일 앱(mailto),
+  // Windows 등 그 외 PC → Gmail 작성 창을 새 탭으로 엽니다.
+  const ua = navigator.userAgent || "";
+  const plat = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
+  const isApple = /Mac|iPhone|iPad|iPod/i.test(plat) || /iPhone|iPad|iPod|Macintosh/i.test(ua);
+  const isAndroid = /Android/i.test(ua);
+  const useNativeMail = isApple || isAndroid;
+
+  function resolveLink(l) {
+    const url = String(l.url || "");
+    if (/^mailto:/i.test(url) && !useNativeMail) {
+      const to = url.replace(/^mailto:/i, "").split("?")[0];
+      return { url: `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}`, newTab: true };
+    }
+    return { url, newTab: /^mailto:/i.test(url) ? false : l.newTab };
+  }
+
+  const linkAttrs = (l) => {
+    const r = resolveLink(l);
+    return `href="${esc(r.url)}"` + (r.newTab ? ' target="_blank" rel="noopener noreferrer"' : "");
+  };
 
   const projectUrl = (p) => `project.html?p=${encodeURIComponent(p.slug)}`;
 

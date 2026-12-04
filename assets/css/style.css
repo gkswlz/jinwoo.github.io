@@ -200,7 +200,7 @@ video {
   position: relative;
   display: block;
   aspect-ratio: 511 / 328;
-  border: 1px solid var(--line);
+  border: 0.8px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
   background: var(--placeholder);
