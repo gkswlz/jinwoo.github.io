@@ -103,12 +103,58 @@
     ).join("");
   }
 
-  function renderBlock(b) {
-    if (!b.src) return `<div class="p-block p-block--empty" style="aspect-ratio:957 / ${Number(b.height) || 540}"></div>`;
-    if (/\.(mp4|webm|mov)$/i.test(b.src)) {
-      return `<video class="p-block" src="${esc(b.src)}" autoplay muted loop playsinline></video>`;
+  const nl2br = (t) => esc(t).replace(/\n/g, "<br />");
+  const paras = (b) => (Array.isArray(b) ? b : b ? [b] : []).map((t) => `<p>${nl2br(t)}</p>`).join("");
+
+  function mediaEl(m, cls = "") {
+    if (!m || !m.src) return `<div class="ph ${cls}" style="aspect-ratio:957 / ${Number(m && m.height) || 538}"></div>`;
+    if (/\.(mp4|webm|mov)$/i.test(m.src)) {
+      return `<video class="${cls}" src="${esc(m.src)}" autoplay muted loop playsinline></video>`;
     }
-    return `<img class="p-block" src="${esc(b.src)}" alt="${esc(b.alt || "")}" loading="lazy" />`;
+    return `<img class="${cls}" src="${esc(m.src)}" alt="${esc(m.alt || "")}" loading="lazy" />`;
+  }
+
+  function renderBlock(b) {
+    if (b.grid) {
+      const ratio = b.ratio ? ` style="--ratio:${esc(b.ratio)}"` : "";
+      return `<div class="b-grid${b.ratio ? " b-grid--fixed" : ""}" style="--cols:${b.cols || b.grid.length}">
+        ${b.grid.map((m) => `<figure${ratio}>${mediaEl(m)}</figure>`).join("")}</div>`;
+    }
+    if (b.stagger) {
+      return `<div class="b-stagger">${b.stagger.map((m) => `<figure>${mediaEl(m)}</figure>`).join("")}</div>`;
+    }
+    if (b.statement) {
+      const st = b.statement;
+      return `<div class="b-statement" style="background-image:url('${esc(st.bg)}')">
+        <div class="b-statement__inner"><h3>${nl2br(st.heading)}</h3>${paras(st.body)}</div></div>`;
+    }
+    if (b.swatches) {
+      return `<ul class="b-swatches">${b.swatches
+        .map((c) => `<li><span style="background:${esc(c.hex)}"></span><b>${esc(c.name)}</b><em>${esc(c.hex)}</em></li>`)
+        .join("")}</ul>`;
+    }
+    return `<figure class="b-image">${mediaEl(b)}</figure>`;
+  }
+
+  function renderSection(sec) {
+    const hasText = sec.label || sec.heading || sec.body || sec.tags;
+    return `<section class="p-section reveal">
+      ${
+        hasText
+          ? `<div class="p-text">
+              <div class="p-text__head">
+                ${sec.label ? `<p class="p-label">${esc(sec.label)}</p>` : ""}
+                ${sec.heading ? `<h2 class="p-heading">${nl2br(sec.heading)}</h2>` : ""}
+              </div>
+              <div class="p-text__body">
+                ${paras(sec.body)}
+                ${sec.tags ? `<p class="p-tags">${sec.tags.map(esc).join(" ")}</p>` : ""}
+              </div>
+            </div>`
+          : ""
+      }
+      ${(sec.media || []).map(renderBlock).join("")}
+    </section>`;
   }
 
   function renderProject() {
@@ -118,26 +164,49 @@
     const p = PROJECTS.find((x) => x.slug === slug) || PROJECTS[0];
     if (!p) return;
     const d = p.detail || {};
+    const meta = d.meta || [
+      { label: "Date", value: p.period },
+      { label: "Project member", value: p.role },
+    ];
     document.title = `${p.title} — ${SITE.name || ""}`;
     root.innerHTML = `
-      <aside class="p-aside">
-        <div class="p-aside__inner">
-          <a class="p-back" href="works.html">← All projects</a>
-          <h1 class="p-title">${esc(p.title)}</h1>
-          <p class="p-tagline">${esc(d.tagline ?? p.subtitle)}</p>
-          ${d.description ? `<p class="p-desc">${esc(d.description)}</p>` : ""}
-          ${
-            d.info && d.info.length
-              ? `<dl class="p-info">${d.info
-                  .map((i) => `<div><dt>${esc(i.label)}</dt><dd>${esc(i.value)}</dd></div>`)
-                  .join("")}</dl>`
-              : ""
-          }
-        </div>
-      </aside>
-      <div class="p-content">
-        ${(d.blocks || []).map(renderBlock).join("")}
-      </div>`;
+      <aside class="p-back-wrap"><a class="p-back" href="works.html">← All projects</a></aside>
+      <article class="p-main">
+        <figure class="p-hero">${mediaEl(d.hero ? { src: d.hero, alt: p.title } : { height: 538 })}</figure>
+        <header class="p-header">
+          <div class="p-header__intro">
+            <h1 class="p-title">${esc(p.title)}</h1>
+            <p class="p-subtitle">${esc(d.subtitle || p.subtitle)}</p>
+            ${d.description ? `<p class="p-desc">${nl2br(d.description)}</p>` : ""}
+          </div>
+          <dl class="p-meta">
+            ${meta.map((m) => `<div><dt>${esc(m.label)}</dt><dd>${nl2br(m.value)}</dd></div>`).join("")}
+          </dl>
+        </header>
+        ${(d.sections || []).map(renderSection).join("")}
+        <nav class="p-next">${nextLink(p)}</nav>
+      </article>`;
+    setupReveal();
+  }
+
+  function nextLink(p) {
+    const i = PROJECTS.indexOf(p);
+    const n = PROJECTS[(i + 1) % PROJECTS.length];
+    if (!n || n === p) return "";
+    return `<a href="${projectUrl(n)}"><span>Next project</span><strong>${esc(n.title)} →</strong></a>`;
+  }
+
+  function setupReveal() {
+    const els = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window) || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      els.forEach((e) => e.classList.add("is-in"));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => entries.forEach((en) => en.isIntersecting && (en.target.classList.add("is-in"), io.unobserve(en.target))),
+      { rootMargin: "0px 0px -8% 0px" }
+    );
+    els.forEach((e) => io.observe(e));
   }
 
   if (SITE.siteTitle && document.body.dataset.page !== "project") {
