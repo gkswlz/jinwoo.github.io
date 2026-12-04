@@ -390,7 +390,73 @@ window.PROJECTS = [
     thumbnail: "assets/images/strm/thumbnail.jpg",
     cover: "assets/images/strm/cover.jpg",
     featured: true,
-    detail: { ...PLACEHOLDER_DETAIL },
+    detail: {
+      hero: "assets/images/strm/hero.jpg",
+      subtitle: "Broadcast Management Application for Streamers",
+      description:
+        "An integrated creator platform that lets streamers manage the entire workflow within a single application—from pre-production and live broadcasting to post-stream analysis and clip uploads. With AI-powered analytics and automatic highlight detection, STRM supports multi-platform streaming and seamless management across broadcasting, analysis, and content generation.",
+      meta: [
+        { label: "Date", value: "2024.03~2024.06" },
+        { label: "Project member", value: "Team Project", full: true },
+        { label: "Contribution", value: "Sole UX/UI Designer", note: "Planning & Research 33% · UX/UI Design 100%", full: true },
+      ],
+      sections: [
+        {
+          label: "User Research",
+          heading: "Solo Streamers Handle\nEverything Alone",
+          body: [
+            "A solo streamer often struggles to handle the entire workflow alone, making it difficult to build an efficient growth routine.",
+            "Through interviews with three streamers, we identified the challenges they face before and after broadcasting.",
+          ],
+          media: [{ src: "assets/images/strm/research.jpg", rounded: true, alt: "Interview quotes from three streamers" }],
+        },
+        {
+          label: "Solution",
+          heading: "One App for Every\nStage of a Broadcast",
+          body: "Simplifying the streaming workflow for solo streamers so they can manage every stage of their broadcast with ease: multi-platform streaming in a single app, AI-powered viewer reaction & channel insights, and easy schedule & viewer management.",
+          media: [{ src: "assets/images/strm/solution.jpg", rounded: true, alt: "Three key solutions" }],
+        },
+        {
+          label: "Branding",
+          heading: "Logo, Color & Type",
+          body: "The bracket symbol frames the stream like a broadcast screen. A vivid lime key color sits on a dark interface, with Strech Pro for the logotype and Pretendard for the UI.",
+          media: [{ src: "assets/images/strm/branding.jpg", alt: "Main logo, letter logo, symbols, key colors and fonts" }],
+        },
+        {
+          label: "Main Home",
+          heading: "Home & Multistreaming",
+          body: [
+            "Easily check your scheduled broadcasts and past highlights right from the home screen.",
+            "Stream to multiple platforms simultaneously through multi-output settings — all within a single app.",
+          ],
+          media: [{ src: "assets/images/strm/home.jpg", rounded: true, alt: "Home screen, multistreaming and connected channels" }],
+        },
+        {
+          label: "AI Assistant",
+          heading: "Automatic Highlights\nfrom Viewer Reactions",
+          body: "AI analyzes real-time chat, emotions, and viewing patterns, and after the stream, provides data-driven reports that support channel growth — automatically generating highlights based on viewer reactions.",
+          media: [{ src: "assets/images/strm/ai.jpg", rounded: true, alt: "Stream recap, top moments and donations" }],
+        },
+        {
+          label: "Schedule & Viewer",
+          heading: "Plan Streams,\nUnderstand Viewers",
+          body: [
+            "Schedule — Register upcoming streams and view summaries of past broadcasts at a glance. Schedule your broadcast time, output platforms, and more with ease.",
+            "Viewer — Understand the direction of your content using AI-driven viewer insights.",
+          ],
+          media: [
+            {
+              ratio: "937/800",
+              rounded: true,
+              grid: [
+                { src: "assets/images/strm/schedule.jpg", alt: "Calendar and stream scheduling", caption: "Schedule" },
+                { src: "assets/images/strm/viewer.jpg", alt: "Viewer rankings, trends and AI channel coaching", caption: "Viewer" },
+              ],
+            },
+          ],
+        },
+      ],
+    },
   },
   {
     slug: "rei",
