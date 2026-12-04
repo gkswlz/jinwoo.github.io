@@ -413,7 +413,7 @@ window.PROJECTS = [
         },
         {
           label: "UX Scenario 02",
-          heading: "Customize Your PBV Layout\nto Suit Your Purpose",
+          heading: "Customize Your\nPBV Layout",
           body: "Adjust module packages, partitions, and seating to your liking. You can also swap individual modules within each package.",
           media: [{ src: "assets/images/frame/scenario-02.jpg", rounded: true, alt: "Packages, walls and seats customization screens" }],
         },
