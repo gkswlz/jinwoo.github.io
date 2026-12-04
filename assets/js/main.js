@@ -103,7 +103,7 @@
     ).join("");
   }
 
-  const nl2br = (t) => esc(t).replace(/\n/g, "<br />");
+  const nl2br = (t) => esc(t).replace(/\n/g, "<br />").replace(/&lt;(\/?)b&gt;/g, "<$1b>");
   const paras = (b) => (Array.isArray(b) ? b : b ? [b] : []).map((t) => `<p>${nl2br(t)}</p>`).join("");
 
   function mediaEl(m, cls = "") {
@@ -116,9 +116,14 @@
 
   function renderBlock(b) {
     if (b.grid) {
-      const ratio = b.ratio ? ` style="--ratio:${esc(b.ratio)}"` : "";
-      return `<div class="b-grid${b.ratio ? " b-grid--fixed" : ""}" style="--cols:${b.cols || b.grid.length}">
-        ${b.grid.map((m) => `<figure${ratio}>${mediaEl(m)}</figure>`).join("")}</div>`;
+      const tpl = b.template ? `grid-template-columns:${esc(b.template)};` : `--cols:${b.cols || b.grid.length};`;
+      const fig = (m) =>
+        `<figure>${b.ratio ? `<div class="b-ratio" style="aspect-ratio:${esc(b.ratio)}">${mediaEl(m)}</div>` : mediaEl(m)}${
+          m.caption ? `<figcaption>${nl2br(m.caption)}</figcaption>` : ""
+        }</figure>`;
+      return `<div class="b-grid${b.ratio ? " b-grid--fixed" : ""}${b.captions || b.grid.some((m) => m.caption) ? " b-grid--cap" : ""}" style="${tpl}">${b.grid
+        .map(fig)
+        .join("")}</div>`;
     }
     if (b.stagger) {
       return `<div class="b-stagger">${b.stagger.map((m) => `<figure>${mediaEl(m)}</figure>`).join("")}</div>`;
@@ -129,11 +134,12 @@
         <div class="b-statement__inner"><h3>${nl2br(st.heading)}</h3>${paras(st.body)}</div></div>`;
     }
     if (b.swatches) {
-      return `<ul class="b-swatches">${b.swatches
+      return `<ul class="b-swatches" style="--n:${b.swatches.length}">${b.swatches
         .map((c) => `<li><span style="background:${esc(c.hex)}"></span><b>${esc(c.name)}</b><em>${esc(c.hex)}</em></li>`)
         .join("")}</ul>`;
     }
-    return `<figure class="b-image">${mediaEl(b)}</figure>`;
+    const mw = b.maxWidth ? ` style="max-width:${esc(b.maxWidth)};margin-left:auto;margin-right:auto"` : "";
+    return `<figure class="b-image"${mw}>${mediaEl(b)}${b.caption ? `<figcaption>${nl2br(b.caption)}</figcaption>` : ""}</figure>`;
   }
 
   function renderSection(sec) {
@@ -180,7 +186,14 @@
             ${d.description ? `<p class="p-desc">${nl2br(d.description)}</p>` : ""}
           </div>
           <dl class="p-meta">
-            ${meta.map((m) => `<div><dt>${esc(m.label)}</dt><dd>${nl2br(m.value)}</dd></div>`).join("")}
+            ${meta
+              .map(
+                (m) =>
+                  `<div><dt>${esc(m.label)}</dt><dd>${
+                    m.href ? `<a class="u-link p-meta__link" href="${esc(m.href)}" target="_blank" rel="noopener noreferrer">${nl2br(m.value)}</a>` : nl2br(m.value)
+                  }</dd></div>`
+              )
+              .join("")}
           </dl>
         </header>
         ${(d.sections || []).map(renderSection).join("")}

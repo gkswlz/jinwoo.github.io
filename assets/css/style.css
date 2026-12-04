@@ -490,8 +490,42 @@ video {
   height: 100%;
   object-fit: cover;
 }
+.b-ratio {
+  overflow: hidden;
+  border-radius: 6px;
+  background: #1c1c1c;
+}
 .b-grid--fixed figure {
-  aspect-ratio: var(--ratio);
+  background: none;
+  border-radius: 0;
+  overflow: visible;
+}
+.b-grid:not(.b-grid--fixed) figure {
+  background: none;
+}
+.b-grid:not(.b-grid--fixed) img {
+  height: auto;
+}
+.b-grid--cap figure {
+  border-radius: 0;
+  overflow: visible;
+}
+.b-grid--cap img {
+  border-radius: 6px;
+}
+.p-main figcaption {
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.5;
+  letter-spacing: -0.14px;
+  opacity: 0.6;
+}
+.p-main figcaption b {
+  font-weight: 600;
+}
+.p-meta__link {
+  font-size: 16px;
+  font-weight: 500;
 }
 
 /* 계단식 카드 (Figma Background 섹션) */
@@ -551,7 +585,7 @@ video {
 /* 컬러 칩 */
 .b-swatches {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(var(--n, 4), minmax(0, 1fr));
   gap: 24px;
   margin: 0;
   padding: 8px 0 0;

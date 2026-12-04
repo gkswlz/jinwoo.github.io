@@ -166,7 +166,167 @@ window.PROJECTS = [
     thumbnail: "assets/images/haios/thumbnail.jpg",
     cover: "assets/images/haios/cover.jpg",
     featured: true,
-    detail: { ...PLACEHOLDER_DETAIL },
+    detail: {
+      hero: "assets/images/haios/hero.jpg",
+      subtitle: "Circular-display mobility OS for leisure and social connection",
+      description:
+        "Haios proposes a new mobility experience for socially minded Gen Z, enabling natural connections with new people and immersive leisure activities. An adaptable interior and mode-based OS shift between solo and group activities, balancing personal space with social connection on the move.",
+      meta: [
+        { label: "Date", value: "2026.03~2026.10" },
+        { label: "Project member", value: "Team Project (3)\n1 Transportation, 2 UX/UI" },
+        { label: "Contribution", value: "UX/UI Designer · Overall 33.3%\n50% of planning, research, interior UX,\ncircular-display UX/UI and GUI design" },
+        { label: "Tools", value: "After Effects, Blender" },
+        { label: "Video", value: "Motion & introduction film ↗", href: "https://drive.google.com/drive/folders/1nR1zL7b0dfc2OhP3G_cLsm8QvIW3chjN?usp=sharing" },
+      ],
+      sections: [
+        {
+          label: "Background",
+          heading: "Gen Z prefers loose connections.\nOur focus: outdoor leisure groups",
+          body: [
+            "Loose connections center on being ‘apart yet together’: flexible relationships built around shared goals and needs, rather than emotional bonds or ongoing interaction.",
+            "Among various social groups, we focused on outdoor leisure groups. These groups travel beyond the city to beaches, mountains, and ski resorts to enjoy leisure activities.",
+          ],
+          media: [
+            {
+              ratio: "718/567",
+              grid: [
+                { src: "assets/images/haios/bg-spatial.jpg", alt: "Flexible vehicle interior", caption: "<b>Spatial Flexibility in Mobility</b>\nAutonomous driving transforms the vehicle into a space for various experiences." },
+                { src: "assets/images/haios/bg-social.jpg", alt: "Group of people socializing", caption: "<b>Gen Z, seeking Socializing</b>\nTogether yet apart, Gen Z seeks to socialize with strangers." },
+              ],
+            },
+            { src: "assets/images/haios/bg-diagram.jpg", alt: "Companion, purpose and needs map of outdoor leisure groups" },
+          ],
+        },
+        {
+          label: "Interior",
+          heading: "New Composition\nof Interior",
+          body: "Seamless transition between Group and Personal modes. Swivel seats gather four passengers around a circular display, or turn them toward their own window for time alone.",
+          media: [
+            {
+              ratio: "966/511",
+              grid: [
+                { src: "assets/images/haios/mode-group.jpg", alt: "Group mode seat layout", caption: "Group Mode" },
+                { src: "assets/images/haios/mode-personal.jpg", alt: "Personal mode seat layout", caption: "Personal Mode" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Interior",
+          heading: "Interaction Table",
+          body: [
+            "Common Tab — Unify controls with a shared interface. To keep interactions simple and prevent conflicts among four users, each pair shares a single tab for key controls.",
+            "Personal Panel — Private content at the ideal viewing angle. Dedicated personal panels let each user view private information and essential content at an optimal angle from their seat.",
+          ],
+          media: [
+            { src: "assets/images/haios/table.jpg", alt: "Interaction table with circular display", maxWidth: "760px" },
+            {
+              ratio: "666/375",
+              grid: [
+                { src: "assets/images/haios/table-common.jpg", alt: "Common tab", caption: "Common Tab" },
+                { src: "assets/images/haios/table-panel.jpg", alt: "Personal panel", caption: "Personal Panel" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Concept",
+          heading: "Apart Yet Together",
+          body: [
+            "Inspired by an interior where four people gather around a circular display to share an experience or enjoy time alone, the symbol uses five circles that morph, merge, and separate.",
+            "A circular halftone pattern extends this visual language across the graphics, creating a cohesive identity.",
+          ],
+          media: [
+            { src: "assets/images/haios/logo.jpg", alt: "Haios logo", maxWidth: "380px" },
+            {
+              template: "1.77fr 1.29fr 1.48fr",
+              grid: [
+                { src: "assets/images/haios/concept-interior.jpg", alt: "L4 interior composition", caption: "L4 composition inspired logo" },
+                { src: "assets/images/haios/concept-symbol.jpg", alt: "Five-circle symbol on grid", caption: "Symbol grid" },
+                { src: "assets/images/haios/concept-halftone.jpg", alt: "Halftone pattern", caption: "Logo graphic based halftone pattern" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Brand",
+          heading: "Key Color & Typeface",
+          body: "Main typeface — Funnel Display\nSub typeface — Pretendard",
+          media: [
+            {
+              swatches: [
+                { name: "Key Color 01", hex: "#5E79FF" },
+                { name: "Key Color 02", hex: "#763CFF" },
+                { name: "Key Color 03", hex: "#A256DF" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Explore",
+          heading: "AI Recommendations",
+          body: "They can access Haios AI anytime through an AI button for activity-based recommendations and route adjustments.",
+          media: [
+            {
+              template: "1.05fr 1.65fr",
+              grid: [
+                { src: "assets/images/haios/ai-01.jpg", alt: "AI button and voice request" },
+                { src: "assets/images/haios/ai-02.jpg", alt: "AI recommending spots on the circular display" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Explore",
+          heading: "Immersive Exploration",
+          body: "They can seamlessly switch between 2D and 3D views to explore recommended locations more immersively, with real-time weather conditions and realistic views.",
+          media: [
+            {
+              ratio: "1292/722",
+              grid: [
+                { src: "assets/images/haios/explore-2d.jpg", alt: "2D map view", caption: "2D View" },
+                { src: "assets/images/haios/explore-3d.jpg", alt: "3D terrain view", caption: "3D View" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Explore",
+          heading: "Route Preview",
+          body: "Once the route is finalized, they can preview the journey through a simulation before reaching their destination.",
+          media: [
+            {
+              template: "1.66fr 0.53fr",
+              grid: [
+                { src: "assets/images/haios/route-01.jpg", alt: "Route on circular display" },
+                { src: "assets/images/haios/route-02.jpg", alt: "Route simulation" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Personal Mode",
+          heading: "Personalized Relaxation",
+          body: "Pressing the PUI button on the seat activates Personal Mode, giving passengers a moment to relax in their own space. The content shifts from the circular display to the window UI, so passengers can continue viewing it there.",
+          media: [
+            { src: "assets/images/haios/personal-01.jpg", alt: "Window UI in personal mode" },
+            {
+              ratio: "726/539",
+              grid: [
+                { src: "assets/images/haios/personal-02.jpg", alt: "PUI button on the seat", caption: "PUI button on the seat" },
+                { src: "assets/images/haios/personal-03.jpg", alt: "Seat turned to personal mode", caption: "Seat in Personal Mode" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Process",
+          heading: "Working Process",
+          body: "From paper prototypes and user tests around a round table to the final circular-display mockup shown at the exhibition.",
+          media: [{ src: "assets/images/haios/process.jpg", alt: "Working process photos" }],
+        },
+      ],
+    },
   },
   {
     slug: "frame",
