@@ -150,7 +150,10 @@
         .join("")}</ul>`;
     }
     const mw = b.maxWidth ? ` style="max-width:${esc(b.maxWidth)};margin-left:auto;margin-right:auto"` : "";
-    return `<figure class="b-image${b.rounded ? " is-rounded" : ""}"${mw}>${mediaEl(b)}${b.caption ? `<figcaption>${nl2br(b.caption)}</figcaption>` : ""}</figure>`;
+    const lk = b.link
+      ? `<a class="b-link-btn" href="${esc(b.link.href)}" target="_blank" rel="noopener">${esc(b.link.label)}</a>`
+      : "";
+    return `<figure class="b-image${b.rounded ? " is-rounded" : ""}${b.link ? " has-link" : ""}"${mw}>${mediaEl(b)}${lk}${b.caption ? `<figcaption>${nl2br(b.caption)}</figcaption>` : ""}</figure>`;
   }
 
   function renderSection(sec) {

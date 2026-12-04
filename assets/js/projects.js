@@ -408,7 +408,16 @@ window.PROJECTS = [
             "A solo streamer often struggles to handle the entire workflow alone, making it difficult to build an efficient growth routine.",
             "Through interviews with three streamers, we identified the challenges they face before and after broadcasting.",
           ],
-          media: [{ src: "assets/images/strm/research.jpg", rounded: true, alt: "Interview quotes from three streamers" }],
+          media: [
+            {
+              template: "478fr 459fr",
+              rounded: true,
+              grid: [
+                { src: "assets/images/strm/research.jpg", alt: "Interview quotes from three streamers" },
+                { src: "assets/images/strm/research-2.jpg", alt: "" },
+              ],
+            },
+          ],
         },
         {
           label: "Solution",
@@ -452,6 +461,19 @@ window.PROJECTS = [
                 { src: "assets/images/strm/schedule.jpg", alt: "Calendar and stream scheduling", caption: "Schedule" },
                 { src: "assets/images/strm/viewer.jpg", alt: "Viewer rankings, trends and AI channel coaching", caption: "Viewer" },
               ],
+            },
+          ],
+        },
+        {
+          label: "Design System",
+          heading: "One System,\nEvery Screen",
+          body: "Every screen was rebuilt on a dark-first design system — color, spacing and radius tokens, a Pretendard type scale, logotype rules, and a component library organized from atoms to organisms, with all UI flows documented in English for handoff.",
+          media: [
+            {
+              src: "assets/images/strm/design-system.jpg",
+              rounded: true,
+              alt: "STRM Design System file cover",
+              link: { href: "https://www.figma.com/design/ZSb25Jp1hPt9PtwQqyAWNc/STRM-Design-System?node-id=4-2589&t=I9QyNdnLkcoaa8TI-1", label: "Go to Design System File ↗" },
             },
           ],
         },

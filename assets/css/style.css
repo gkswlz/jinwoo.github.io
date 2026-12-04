@@ -491,6 +491,44 @@ video {
   background: var(--placeholder);
 }
 
+/* Image with an overlaid link button (e.g., STRM → Design System file) */
+.b-image.has-link {
+  position: relative;
+}
+.b-link-btn {
+  position: absolute;
+  top: clamp(10px, 1.99%, 19px);
+  right: clamp(10px, 1.93%, 18.5px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 231px;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 10px;
+  background: #cdff00;
+  color: #000;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 12.6px;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.b-link-btn:hover {
+  background: #e6ff7f;
+  transform: translateY(-1px);
+}
+@media (max-width: 640px) {
+  .b-link-btn {
+    min-width: 0;
+    height: 32px;
+    font-size: 11px;
+    padding: 0 12px;
+    border-radius: 8px;
+  }
+}
+
 .b-grid {
   display: grid;
   grid-template-columns: repeat(var(--cols, 2), minmax(0, 1fr));
