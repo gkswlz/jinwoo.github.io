@@ -1,6 +1,6 @@
 /* =========================================================
    Jinwoo Han — Portfolio
-   Figma 기준: 1440px 프레임, 배경 #111
+   Figma 기준: 1440px 프레임, 배경 #000
    ========================================================= */
 
 /* Product Sans 가 컴퓨터에 설치되어 있으면 그대로 쓰고,
@@ -12,7 +12,7 @@
 }
 
 :root {
-  --bg: #111111;
+  --bg: #000000;
   --fg: #ffffff;
   --line: rgba(255, 255, 255, 0.2);
   --placeholder: #d9d9d9;
@@ -348,7 +348,7 @@ video {
   margin: 0;
   aspect-ratio: 957 / 538;
   overflow: hidden;
-  background: #1c1c1c;
+  background: transparent;
 }
 .p-hero img,
 .p-hero video,
@@ -483,7 +483,7 @@ video {
 .b-grid figure {
   overflow: hidden;
   border-radius: 6px;
-  background: #1c1c1c;
+  background: transparent;
 }
 .b-grid img,
 .b-grid video {
@@ -494,7 +494,7 @@ video {
 .b-ratio {
   overflow: hidden;
   border-radius: 6px;
-  background: #1c1c1c;
+  background: transparent;
 }
 .b-grid--fixed figure {
   background: none;
