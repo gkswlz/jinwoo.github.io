@@ -38,133 +38,17 @@ const PLACEHOLDER_DETAIL = {
 };
 
 window.PROJECTS = [
+  // Works 페이지 카드 순서 = 이 배열 순서 (Figma Work 페이지 기준)
   {
-    slug: "flov",
-    title: "FLOV",
-    subtitle: "AI co-pilot for unmanned store management",
-    role: "Team Project, Sole UXUI Designer",
-    period: "2025.09~2025.12",
-    thumbnail: "assets/images/flov/thumbnail.jpg",
-    cover: "assets/images/flov/cover.jpg",
+    slug: "9px-internship",
+    title: "9px Internship",
+    subtitle: "Assisted motion and graphic design for Hyundai UX Studio Project",
+    role: "Team Project, Assistant Designer",
+    period: "2024.10 - 2025.04",
+    thumbnail: "assets/images/9px-internship/thumbnail.jpg",
+    cover: "assets/images/9px-internship/cover.jpg",
     featured: true,
-    detail: {
-      hero: "assets/images/flov/hero.jpg",
-      subtitle: "Mobility IVI-based Work Management AI Co-Pilot",
-      description:
-        "A calm flow for your busy life. FLOV is an AI co-pilot built into the vehicle’s IVI dashboard that helps people running a main job and a side business switch tasks and manage their unmanned store safely while on the move.",
-      meta: [
-        { label: "Date", value: "2024.09~2024.12" },
-        { label: "Project member", value: "Personal Project" },
-        { label: "Contribution", value: "Planning & Research 100%\nUXUI Design 100%" },
-        { label: "Project member", value: "Personal Project" },
-      ],
-      sections: [
-        {
-          label: "Background",
-          heading: "Complex Workflows\nin Daily Mobility",
-          body: "Modern workers who juggle multiple roles need to switch tasks frequently, yet there is little support for managing them efficiently. Work management via smartphone while driving is risky, leaving commute time as an unproductive gap.",
-          media: [
-            {
-              stagger: [
-                { src: "assets/images/flov/issue-01.jpg", alt: "Work Experience Issue 01 — Handle dual jobs more effectively" },
-                { src: "assets/images/flov/issue-02.jpg", alt: "Work Experience Issue 02 — Seamless switching between work and side business" },
-                { src: "assets/images/flov/issue-03.jpg", alt: "Work Experience Issue 03 — Management with phone is too risky while driving" },
-              ],
-            },
-            {
-              statement: {
-                bg: "assets/images/flov/we-need.jpg",
-                heading: "We need",
-                body: "Users need a safe and efficient way to manage both primary and side-work tasks while on the move.\nOur service delivers seamless task switching and store management through an\nAI Co-Pilot integrated into the vehicle’s IVI dashboard.",
-              },
-            },
-          ],
-        },
-        {
-          label: "Visual Concept",
-          heading: "Seamless and Interactive",
-          body: "The AI Assistant of FLOV is inspired by the flexible movement and organic form of jellyfish. A jellyfish glides naturally with the flow without forcing direction, reflecting the role of an AI that gently accompanies the user throughout their day.",
-          media: [
-            {
-              template: "406fr 531fr",
-              grid: [
-                { src: "assets/images/flov/concept-jellyfish.jpg", alt: "Jellyfish reference" },
-                // 영상으로 바꾸려면: video: "assets/videos/flov/orb.mp4"
-                { src: "assets/images/flov/concept-orb.jpg", video: "", alt: "FLOV AI assistant orb" },
-              ],
-            },
-          ],
-        },
-        {
-          stack: true,
-          gap: 0,
-          heading: "AI Assistant Variation",
-          tags: ["#Calm", "#Seamless", "#Connected", "#Trustworthy", "#Fluid"],
-          media: [{ src: "assets/images/flov/ai-variation.jpg", alt: "AI assistant form variations" }],
-        },
-        {
-          label: "Color System",
-          heading: "Calm Deep-Sea Inspired\nColor System",
-          body: "FLOV’s color system is inspired by the calm layers and subtle light shifts of the deep sea. The gradient that moves from bright, watery hues to deep navy visually conveys a sense of stability, focus, and continuity without disrupting the user’s daily flow.",
-          media: [
-            {
-              align: "bottom",
-              grid: [
-                { src: "assets/images/flov/color-gradient.jpg", alt: "FLOV gradient with four key colors" },
-                // 영상으로 바꾸려면: video: "assets/videos/flov/wave.mp4"
-                { src: "assets/images/flov/color-wave.jpg", video: "", alt: "Deep-sea wave motion" },
-              ],
-            },
-          ],
-        },
-        {
-          label: "Iconography",
-          heading: "Seamless Connection,\nLike Liquid Cohesion",
-          body: "FLOV’s icons are designed based on the organic curves and flowing forms created by the cohesive behavior of liquids.",
-          media: [{ src: "assets/images/flov/iconography.jpg", alt: "FLOV icon grid and icon set" }],
-        },
-        {
-          label: "Scenario 01",
-          heading: "Routine-Aware Start",
-          body: "When the user gets into the vehicle, FLOV’s AI Co-Pilot automatically initiates a morning briefing and asks whether to open the unmanned store.",
-          media: [{ src: "assets/images/flov/scenario-01.jpg", rounded: true, alt: "Morning briefing on the IVI dashboard" }],
-        },
-        {
-          label: "Scenario 02",
-          heading: "Voice-Based\nTask Management",
-          body: [
-            "What the user naturally says while driving is recognized by the AI in real time and automatically converted into to-do list items.",
-            "The generated tasks are instantly reflected in the calendar, allowing the schedule to be managed automatically.",
-          ],
-          media: [
-            // 영상으로 바꾸려면: video: "assets/videos/flov/text-to-task.mp4"
-            { src: "assets/images/flov/scenario-02a.jpg", video: "", rounded: true, alt: "Voice input on the IVI dashboard" },
-            { src: "assets/images/flov/scenario-02b.jpg", rounded: true, alt: "Voice input, task generation and daily to-do list" },
-          ],
-        },
-        {
-          label: "Scenario 03",
-          heading: "Store Control\nThrough IoT Integration",
-          body: "IoT-based store integration allows users to intuitively monitor and control their shop directly from the vehicle dashboard. Lighting, music, door locks, HVAC, and CCTV can all be managed in real time while on the move, enabling seamless store operation from anywhere.",
-          media: [
-            { src: "assets/images/flov/scenario-03.jpg", rounded: true, alt: "Store control on the dashboard" },
-            {
-              template: "433fr 504fr",
-              align: "center",
-              rounded: true,
-              grid: [
-                { src: "assets/images/flov/scenario-03-mobile.jpg", alt: "Store control on mobile" },
-                // 피그마의 흰색 빈 박스 — 이미지/영상이 정해지면 src 또는 video 를 넣으세요
-                { ratio: "504 / 459", color: "#ffffff" },
-              ],
-            },
-          ],
-        },
-        {
-          media: [{ src: "assets/images/flov/outro.jpg", alt: "FLOV IVI screens overview" }],
-        },
-      ],
-    },
+    detail: { ...PLACEHOLDER_DETAIL },
   },
   {
     slug: "haios",
@@ -298,6 +182,134 @@ window.PROJECTS = [
           heading: "Working Process",
           body: "From paper prototypes and user tests around a round table to the final circular-display mockup shown at the exhibition.",
           media: [{ src: "assets/images/haios/process.jpg", alt: "Working process photos" }],
+        },
+      ],
+    },
+  },
+  {
+    slug: "flov",
+    title: "FLOV",
+    subtitle: "AI co-pilot for unmanned store management",
+    role: "Personal Project",
+    period: "2025.09~2025.12",
+    thumbnail: "assets/images/flov/thumbnail.jpg",
+    cover: "assets/images/flov/cover.jpg",
+    featured: true,
+    detail: {
+      hero: "assets/images/flov/hero.jpg",
+      subtitle: "Mobility IVI-based Work Management AI Co-Pilot",
+      description:
+        "A calm flow for your busy life. FLOV is an AI co-pilot built into the vehicle’s IVI dashboard that helps people running a main job and a side business switch tasks and manage their unmanned store safely while on the move.",
+      meta: [
+        { label: "Date", value: "2024.09~2024.12" },
+        { label: "Project member", value: "Personal Project" },
+        { label: "Contribution", value: "Planning & Research 100%\nUXUI Design 100%" },
+        { label: "Project member", value: "Personal Project" },
+      ],
+      sections: [
+        {
+          label: "Background",
+          heading: "Complex Workflows\nin Daily Mobility",
+          body: "Modern workers who juggle multiple roles need to switch tasks frequently, yet there is little support for managing them efficiently. Work management via smartphone while driving is risky, leaving commute time as an unproductive gap.",
+          media: [
+            {
+              stagger: [
+                { src: "assets/images/flov/issue-01.jpg", alt: "Work Experience Issue 01 — Handle dual jobs more effectively" },
+                { src: "assets/images/flov/issue-02.jpg", alt: "Work Experience Issue 02 — Seamless switching between work and side business" },
+                { src: "assets/images/flov/issue-03.jpg", alt: "Work Experience Issue 03 — Management with phone is too risky while driving" },
+              ],
+            },
+            {
+              statement: {
+                bg: "assets/images/flov/we-need.jpg",
+                heading: "We need",
+                body: "Users need a safe and efficient way to manage both primary and side-work tasks while on the move.\nOur service delivers seamless task switching and store management through an\nAI Co-Pilot integrated into the vehicle’s IVI dashboard.",
+              },
+            },
+          ],
+        },
+        {
+          label: "Visual Concept",
+          heading: "Seamless and Interactive",
+          body: "The AI Assistant of FLOV is inspired by the flexible movement and organic form of jellyfish. A jellyfish glides naturally with the flow without forcing direction, reflecting the role of an AI that gently accompanies the user throughout their day.",
+          media: [
+            {
+              template: "406fr 531fr",
+              grid: [
+                { src: "assets/images/flov/concept-jellyfish.jpg", alt: "Jellyfish reference" },
+                // 영상으로 바꾸려면: video: "assets/videos/flov/orb.mp4"
+                { src: "assets/images/flov/concept-orb.jpg", video: "", alt: "FLOV AI assistant orb" },
+              ],
+            },
+          ],
+        },
+        {
+          stack: true,
+          gap: 0,
+          heading: "AI Assistant Variation",
+          tags: ["#Calm", "#Seamless", "#Connected", "#Trustworthy", "#Fluid"],
+          media: [{ src: "assets/images/flov/ai-variation.jpg", alt: "AI assistant form variations" }],
+        },
+        {
+          label: "Color System",
+          heading: "Calm Deep-Sea Inspired\nColor System",
+          body: "FLOV’s color system is inspired by the calm layers and subtle light shifts of the deep sea. The gradient that moves from bright, watery hues to deep navy visually conveys a sense of stability, focus, and continuity without disrupting the user’s daily flow.",
+          media: [
+            {
+              align: "bottom",
+              grid: [
+                { src: "assets/images/flov/color-gradient.jpg", alt: "FLOV gradient with four key colors" },
+                // 영상으로 바꾸려면: video: "assets/videos/flov/wave.mp4"
+                { src: "assets/images/flov/color-wave.jpg", video: "", alt: "Deep-sea wave motion" },
+              ],
+            },
+          ],
+        },
+        {
+          label: "Iconography",
+          heading: "Seamless Connection,\nLike Liquid Cohesion",
+          body: "FLOV’s icons are designed based on the organic curves and flowing forms created by the cohesive behavior of liquids.",
+          media: [{ src: "assets/images/flov/iconography.jpg", alt: "FLOV icon grid and icon set" }],
+        },
+        {
+          label: "Scenario 01",
+          heading: "Routine-Aware Start",
+          body: "When the user gets into the vehicle, FLOV’s AI Co-Pilot automatically initiates a morning briefing and asks whether to open the unmanned store.",
+          media: [{ src: "assets/images/flov/scenario-01.jpg", rounded: true, alt: "Morning briefing on the IVI dashboard" }],
+        },
+        {
+          label: "Scenario 02",
+          heading: "Voice-Based\nTask Management",
+          body: [
+            "What the user naturally says while driving is recognized by the AI in real time and automatically converted into to-do list items.",
+            "The generated tasks are instantly reflected in the calendar, allowing the schedule to be managed automatically.",
+          ],
+          media: [
+            // 영상으로 바꾸려면: video: "assets/videos/flov/text-to-task.mp4"
+            { src: "assets/images/flov/scenario-02a.jpg", video: "", rounded: true, alt: "Voice input on the IVI dashboard" },
+            { src: "assets/images/flov/scenario-02b.jpg", rounded: true, alt: "Voice input, task generation and daily to-do list" },
+          ],
+        },
+        {
+          label: "Scenario 03",
+          heading: "Store Control\nThrough IoT Integration",
+          body: "IoT-based store integration allows users to intuitively monitor and control their shop directly from the vehicle dashboard. Lighting, music, door locks, HVAC, and CCTV can all be managed in real time while on the move, enabling seamless store operation from anywhere.",
+          media: [
+            { src: "assets/images/flov/scenario-03.jpg", rounded: true, alt: "Store control on the dashboard" },
+            {
+              template: "433fr 504fr",
+              align: "center",
+              rounded: true,
+              grid: [
+                { src: "assets/images/flov/scenario-03-mobile.jpg", alt: "Store control on mobile" },
+                // 피그마의 흰색 빈 박스 — 이미지/영상이 정해지면 src 또는 video 를 넣으세요
+                { ratio: "504 / 459", color: "#ffffff" },
+              ],
+            },
+          ],
+        },
+        {
+          media: [{ src: "assets/images/flov/outro.jpg", alt: "FLOV IVI screens overview" }],
         },
       ],
     },
@@ -481,6 +493,16 @@ window.PROJECTS = [
     },
   },
   {
+    slug: "gongjakso",
+    title: "Gongjakso",
+    subtitle: "Team-Building Web Platform",
+    role: "Team Project, Sole UXUI Designer",
+    period: "2023.09~2025.02",
+    thumbnail: "assets/images/gongjakso/thumbnail.jpg",
+    featured: false,
+    detail: { ...PLACEHOLDER_DETAIL },
+  },
+  {
     slug: "rei",
     title: "Rei",
     subtitle: "Modular system and UX scenarios for a leisure-assist robot",
@@ -492,30 +514,7 @@ window.PROJECTS = [
     detail: { ...PLACEHOLDER_DETAIL },
   },
   {
-    slug: "9px-internship",
-    title: "9px Internship",
-    subtitle: "Assisted motion and graphic design for Hyundai UX Studio Project",
-    role: "Team Project, Assistant Designer",
-    period: "2024.10 - 2025.04",
-    thumbnail: "assets/images/9px-internship/thumbnail.jpg",
-    cover: "assets/images/9px-internship/cover.jpg",
-    featured: true,
-    detail: { ...PLACEHOLDER_DETAIL },
-  },
-  {
     slug: "muve",
-    title: "muve",
-    subtitle: "Interaction platform for robotic appliances and small home robots",
-    role: "Team Project, Industrial Designer",
-    period: "2024.07~2024.08",
-    thumbnail: "assets/images/muve/thumbnail.jpg",
-    featured: false,
-    detail: { ...PLACEHOLDER_DETAIL },
-  },
-  // 디자인에서 muve 카드가 한 번 더 복제되어 있어 그대로 넣었습니다.
-  // 8번째 프로젝트로 교체하거나 이 블록을 지우세요.
-  {
-    slug: "muve-2",
     title: "muve",
     subtitle: "Interaction platform for robotic appliances and small home robots",
     role: "Team Project, Industrial Designer",
