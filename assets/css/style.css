@@ -109,7 +109,10 @@ video {
 
 /* ---------- Home (Frame 1) ---------- */
 .home {
-  padding: 60px 34px 200px 58px;
+  padding: 60px 0 200px;
+}
+.home__inner {
+  padding: 0 35px 0 58px;
 }
 
 .hero {
@@ -163,17 +166,159 @@ video {
   white-space: nowrap;
 }
 
-.selected {
-  display: grid;
-  grid-template-columns: 262px minmax(0, 1fr);
-  column-gap: 32px;
-  margin-top: 214px;
+/* ---------- Resume ---------- */
+.resume {
+  margin-left: 323px; /* 사진(262) + 간격(61) */
+  margin-top: 60px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
 }
-.selected__aside {
+.r-info {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 64px;
+  gap: 32px;
+  margin: 0;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--line);
+}
+.r-info dt {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: -0.14px;
+  opacity: 0.5;
+  margin-bottom: 10px;
+}
+.r-info dd p {
+  font-size: 16px;
+  line-height: 1.55;
+  letter-spacing: -0.16px;
+}
+.r-cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 64px;
+  padding-top: 56px;
+}
+.r-col {
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  gap: 64px;
+}
+.r-block__title {
+  margin: 0 0 8px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 24px;
+  letter-spacing: -0.48px;
+}
+.r-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.r-item {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.r-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.r-item__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+}
+.r-item__row + .r-item__row {
+  margin-top: 4px;
+}
+.r-item__name {
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: -0.36px;
+}
+.r-item__sub {
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: -0.16px;
+  opacity: 0.55;
+}
+.r-item__meta {
+  flex-shrink: 0;
+  font-weight: 500;
+  font-size: 14px;
+  letter-spacing: -0.14px;
+  opacity: 0.5;
   text-align: right;
+  white-space: nowrap;
+}
+.r-item__note {
+  margin-top: 4px;
+  font-size: 14px;
+  opacity: 0.35;
+}
+.r-item__desc {
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.65;
+  letter-spacing: -0.14px;
+  opacity: 0.75;
+}
+.r-sub {
+  margin-top: 18px;
+  padding-left: 16px;
+  border-left: 2px solid #cdff00;
+}
+.r-sub__name {
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.16px;
+}
+.r-sub .r-item__desc {
+  margin-top: 8px;
+}
+.r-skills {
+  display: grid;
+  grid-template-columns: minmax(0, 2.4fr) minmax(0, 1fr);
+  gap: 32px;
+  padding-top: 22px;
+}
+.r-skills__level {
+  font-weight: 600;
+  font-size: 16px;
+  letter-spacing: -0.16px;
+  margin-bottom: 14px;
+}
+.r-skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.r-skills li {
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  font-size: 14px;
+  letter-spacing: -0.14px;
+  opacity: 0.85;
+}
+
+/* ---------- Selected Works (끝없이 흐르는 카드) ---------- */
+.selected {
+  margin-top: 168px;
+}
+.selected__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  max-width: var(--frame);
+  margin: 0 auto;
+  padding: 0 35px 0 58px;
 }
 .selected__title {
   font-family: var(--font-display);
@@ -183,16 +328,53 @@ video {
   white-space: nowrap;
 }
 .selected__all {
-  margin-top: 8px;
   opacity: 0.7;
 }
 .selected__all:hover {
   opacity: 0.4;
 }
-.selected__grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 511px));
-  gap: 32px;
+.marquee {
+  margin-top: 42px;
+  overflow: hidden;
+}
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marquee var(--marquee-duration, 54s) linear infinite;
+}
+.marquee__set {
+  display: flex;
+  gap: 20px;
+  padding-right: 20px;
+}
+/* 마우스를 올리면 멈춤 */
+.marquee:hover .marquee__track,
+.marquee:focus-within .marquee__track {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.marquee .s-card {
+  flex: none;
+  width: 511px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+  }
+  .marquee__track {
+    animation: none;
+  }
+  .marquee__set[aria-hidden],
+  .marquee__set + .marquee__set {
+    display: none;
+  }
 }
 
 /* 메인 카드 + 호버 인터랙션 */
@@ -766,12 +948,45 @@ video {
     font-size: 16px;
   }
   .home {
-    padding: 24px 20px 120px;
+    padding: 24px 0 120px;
   }
-  .hero,
-  .selected {
+  .home__inner,
+  .selected__head {
+    padding: 0 20px;
+  }
+  .hero {
     grid-template-columns: 1fr;
     row-gap: 28px;
+  }
+  .resume {
+    margin-left: 0;
+    margin-top: 48px;
+    padding-top: 32px;
+  }
+  .r-info,
+  .r-cols,
+  .r-skills {
+    grid-template-columns: 1fr;
+  }
+  .r-info {
+    gap: 24px;
+  }
+  .r-cols {
+    row-gap: 56px;
+    padding-top: 40px;
+  }
+  .r-item__row {
+    flex-direction: column;
+    gap: 2px;
+  }
+  .r-item__meta {
+    text-align: left;
+  }
+  .marquee .s-card {
+    width: 300px;
+  }
+  .marquee {
+    margin-top: 24px;
   }
   .hero__photo {
     width: 200px;
@@ -790,12 +1005,6 @@ video {
   .selected {
     margin-top: 120px;
   }
-  .selected__aside {
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: baseline;
-  }
-  .selected__grid,
   .works__grid {
     grid-template-columns: 1fr;
     gap: 20px;

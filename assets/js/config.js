@@ -30,6 +30,106 @@ window.SITE = {
     { label: "Contact", url: "mailto:jinhanwoo3_@naver.com" },
   ],
 
+  // 메인 이력 영역 (Resume)
+  // - 항목을 추가/삭제하면 그대로 반영됩니다.
+  // - desc 는 줄마다 배열로 적으면 줄바꿈됩니다.
+  resume: {
+    info: [
+      { label: "Education", lines: ["Hongik University", "B.A. in Industrial Design", "2022 – 2027 (expected Feb 2027) · GPA 4.01"] },
+      { label: "Language", lines: ["English", "Korean"] },
+    ],
+    columns: [
+      [
+        {
+          title: "Work Experience",
+          items: [
+            {
+              name: "9px design, Design Intern",
+              date: "2024.10 – 2025.04",
+              sub: "Mobility UXUI Design, Motion Design",
+              children: [
+                {
+                  name: "Hyundai UX Studio Project",
+                  role: "Assistant Designer",
+                  desc: [
+                    "Assisted in designing UX flows based on Hyundai’s next-generation infotainment system, Pleos Connect.",
+                    "Supported UI design and motion design in IVI.",
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          title: "Project Experience",
+          items: [
+            { name: "BMW Designworks", date: "2026.06 – Current", sub: "Future Bespoke for BMW Alpina", role: "UXUI Designer" },
+            {
+              name: "Kia Worldwide",
+              date: "2025.09 – 2025.12",
+              sub: "PBV Project",
+              role: "Team Leader, UXUI Designer",
+              desc: [
+                "Project planning and leadership for the PBV initiative.",
+                "Led mobile and IVI UX/UI design by conducting user research and developing user scenarios.",
+              ],
+            },
+            {
+              name: "Rainbow Robotics",
+              date: "2025.05 – 2025.10",
+              sub: "Humanizing Home Robotics Project",
+              note: "Exhibited at 2025 DDP Design Fair",
+              role: "UXUI Designer",
+              desc: [
+                "UX scenario design, robot display UI, and motion design for home robotic interactions.",
+                "Designed the ProtoPie prototype for a tablet application that enables robot customization.",
+              ],
+            },
+            {
+              name: "LG Electronics",
+              date: "2024.07 – 2024.08",
+              sub: "Home Compact Robot Project",
+              role: "Industrial Designer",
+              desc: [
+                "Collaborated with LG on the design of the next model of the Q9 home robot.",
+                "Designed UX scenarios for in-home use, robot product designs, and produced scenario visualization videos.",
+              ],
+            },
+          ],
+        },
+      ],
+      [
+        {
+          title: "Activities",
+          items: [
+            { name: "Korea Design Membership 7th", date: "2026.03 – Current", role: "UXUI Designer" },
+            {
+              name: "Design Studio i",
+              date: "2024.09 – 2025.08",
+              sub: "Hongik University, Product Design Study Group",
+              role: "Vice President",
+              desc: "Organized and led activities for a product design academic club, coordinating workshops, exhibitions and managed the club’s Instagram content.",
+            },
+          ],
+        },
+        {
+          title: "Skills",
+          skills: [
+            { level: "Advanced", list: ["Figma", "After Effects", "ProtoPie", "Illustrator", "Blender", "Photoshop", "Lightroom", "Premiere Pro"] },
+            { level: "Intermediate", list: ["InDesign", "Rhino"] },
+          ],
+        },
+        {
+          title: "Award",
+          items: [{ name: "Red Dot Award: Design Concept 2026", date: "June 2026", sub: "Winner" }],
+        },
+      ],
+    ],
+  },
+
+  // Selected Works 카드가 흐르는 속도 (카드 1장당 초, 클수록 느림)
+  marqueeSecondsPerCard: 13,
+
   // 메인의 "Selected Works" 영역
   selectedWorksTitle: "Selected Works",
   viewAllLabel: "View All ↗",

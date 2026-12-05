@@ -64,29 +64,70 @@
         </div>`;
     }
 
+    const res = document.querySelector("[data-resume]");
+    if (res && SITE.resume) res.innerHTML = resumeHtml(SITE.resume);
+
     const sel = document.querySelector("[data-selected]");
     if (sel) {
       const featured = PROJECTS.filter((p) => p.featured);
-      sel.innerHTML = `
-        <div class="selected__aside">
-          <h2 class="selected__title">${esc(SITE.selectedWorksTitle)}</h2>
-          <a class="u-link selected__all" href="works.html">${esc(SITE.viewAllLabel)}</a>
-        </div>
-        <div class="selected__grid">
-          ${featured
-            .map(
-              (p) => `
-            <a class="s-card" href="${projectUrl(p)}">
-              <img src="${esc(p.cover || p.thumbnail)}" alt="${esc(p.title)}" loading="lazy" />
+      const card = (p, dup) => `
+            <a class="s-card" href="${projectUrl(p)}"${dup ? ' aria-hidden="true" tabindex="-1"' : ""}>
+              <img src="${esc(p.cover || p.thumbnail)}" alt="${dup ? "" : esc(p.title)}" loading="lazy" />
               <div class="s-card__caption">
                 <p class="s-card__title">${esc(p.title)}</p>
                 <p class="s-card__sub">${esc(p.subtitle)}</p>
               </div>
-            </a>`
-            )
-            .join("")}
+            </a>`;
+      // 같은 카드 묶음을 두 번 이어 붙여 끊김 없이 계속 흐르게 합니다.
+      const set = (dup) => `<div class="marquee__set">${featured.map((p) => card(p, dup)).join("")}</div>`;
+      sel.innerHTML = `
+        <div class="selected__head">
+          <h2 class="selected__title">${esc(SITE.selectedWorksTitle)}</h2>
+          <a class="u-link selected__all" href="works.html">${esc(SITE.viewAllLabel)}</a>
+        </div>
+        <div class="marquee">
+          <div class="marquee__track" style="--marquee-duration:${Math.max(30, featured.length * (SITE.marqueeSecondsPerCard || 9))}s">
+            ${set(false)}${set(true)}
+          </div>
         </div>`;
     }
+  }
+
+  function resumeHtml(r) {
+    const lines = (d) => (Array.isArray(d) ? d : d ? [d] : []).map((x) => `<p>${esc(x)}</p>`).join("");
+    const item = (it) => `
+      <li class="r-item">
+        <div class="r-item__row"><p class="r-item__name">${esc(it.name)}</p>${it.date ? `<p class="r-item__meta">${esc(it.date)}</p>` : ""}</div>
+        ${it.sub || it.role ? `<div class="r-item__row"><p class="r-item__sub">${esc(it.sub || "")}</p>${it.role ? `<p class="r-item__meta">${esc(it.role)}</p>` : ""}</div>` : ""}
+        ${it.note ? `<p class="r-item__note">${esc(it.note)}</p>` : ""}
+        ${it.desc ? `<div class="r-item__desc">${lines(it.desc)}</div>` : ""}
+        ${(it.children || [])
+          .map(
+            (c) => `
+          <div class="r-sub">
+            <div class="r-item__row"><p class="r-sub__name">${esc(c.name)}</p>${c.role ? `<p class="r-item__meta">${esc(c.role)}</p>` : ""}</div>
+            ${c.desc ? `<div class="r-item__desc">${lines(c.desc)}</div>` : ""}
+          </div>`
+          )
+          .join("")}
+      </li>`;
+    const block = (b) => `
+      <div class="r-block">
+        <h3 class="r-block__title">${esc(b.title)}</h3>
+        ${b.items ? `<ul class="r-list">${b.items.map(item).join("")}</ul>` : ""}
+        ${
+          b.skills
+            ? `<div class="r-skills">${b.skills
+                .map((g) => `<div class="r-skills__group"><p class="r-skills__level">${esc(g.level)}</p><ul>${g.list.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`)
+                .join("")}</div>`
+            : ""
+        }
+      </div>`;
+    return `
+      <dl class="r-info">${(r.info || [])
+        .map((i) => `<div><dt>${esc(i.label)}</dt><dd>${lines(i.lines)}</dd></div>`)
+        .join("")}</dl>
+      <div class="r-cols">${(r.columns || []).map((col) => `<div class="r-col">${col.map(block).join("")}</div>`).join("")}</div>`;
   }
 
   function renderWorks() {
