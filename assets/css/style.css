@@ -1107,3 +1107,16 @@ body[data-page="works"] {
   gap: 8px 24px;
   margin-top: 8px;
 }
+
+/* iOS Safari 기본 재생 버튼/컨트롤 숨김 */
+video::-webkit-media-controls,
+video::-webkit-media-controls-panel,
+video::-webkit-media-controls-start-playback-button,
+video::-webkit-media-controls-overlay-play-button {
+  display: none !important;
+  -webkit-appearance: none;
+  opacity: 0 !important;
+}
+video {
+  pointer-events: none;
+}

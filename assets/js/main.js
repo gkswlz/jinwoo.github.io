@@ -157,7 +157,7 @@
     const vsrc = m.video || (/\.(mp4|webm|mov)$/i.test(m.src) ? m.src : "");
     if (vsrc) {
       const poster = m.video && m.src ? ` poster="${esc(m.src)}"` : "";
-      return `<video class="${cls}" src="${esc(vsrc)}"${poster} autoplay muted loop playsinline></video>`;
+      return `<video class="${cls}" src="${esc(vsrc)}"${poster} autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback></video>`;
     }
     return `<img class="${cls}" src="${esc(m.src)}" alt="${esc(m.alt || "")}" loading="lazy" />`;
   }
@@ -238,6 +238,7 @@
         <nav class="p-next">${nextLink(p)}</nav>
       </article>`;
     setupReveal();
+    setupAutoplay();
   }
 
   // 정보 항목: full(한 줄 전체), intro(왼쪽 소개 아래), note(작은 보조 설명), href(링크)
@@ -273,6 +274,31 @@
     const n = PROJECTS[(i + 1) % PROJECTS.length];
     if (!n || n === p) return "";
     return `<a href="${projectUrl(n)}"><span>Next project</span><strong>${esc(n.title)} →</strong></a>`;
+  }
+
+  // iOS Safari: muted 속성을 프로퍼티로도 지정하고 직접 play() — 실패 시 첫 터치/스크롤 때 다시 시도
+  function setupAutoplay() {
+    const vids = [...document.querySelectorAll("video")];
+    if (!vids.length) return;
+    const tryPlay = (v) => {
+      v.muted = true;
+      v.defaultMuted = true;
+      v.playsInline = true;
+      const p = v.play();
+      if (p && p.catch) p.catch(() => {});
+    };
+    vids.forEach((v) => {
+      v.setAttribute("muted", "");
+      tryPlay(v);
+      v.addEventListener("pause", () => { if (!document.hidden) tryPlay(v); });
+    });
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && tryPlay(e.target)), { threshold: 0.1 });
+      vids.forEach((v) => io.observe(v));
+    }
+    const kick = () => vids.forEach(tryPlay);
+    ["touchstart", "scroll", "click"].forEach((ev) => window.addEventListener(ev, kick, { passive: true, once: true }));
+    document.addEventListener("visibilitychange", () => { if (!document.hidden) kick(); });
   }
 
   function setupReveal() {
