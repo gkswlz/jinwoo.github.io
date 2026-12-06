@@ -71,13 +71,13 @@ window.PROJECTS = [
           label: "Background",
           heading: "9px × Hyundai\nMotor Company",
           body: "Hyundai Motor Company partnered with 9px, a UX/UI design agency, to design the in-vehicle experiences exhibited at its Gangnam UX Studio — the Connect Test Buck and UX Validation Buck. I was working at 9px as a UX/UI intern at the time, which gave me the chance to join the project and support the team across UI flows, the design system and motion.",
-          media: [{ src: "assets/images/9px-internship/collaboration.jpg", alt: "Hyundai Motor Company commissions 9px; Jinwoo joined as a 9px UX/UI intern" }],
+          media: [{ src: "assets/images/9px-internship/collaboration-v2.jpg", alt: "Hyundai Motor Company (client) and 9px (design partner)" }],
         },
         {
           label: "Project Brief",
           heading: "Pleos Connect\nat Hyundai UX Studio",
-          body: "This project designed the interface of a UX Test Buck at Hyundai Motor's own UX experience studio in Gangnam, Seoul, so visitors could experience Hyundai's next-generation infotainment system, Pleos Connect. Based on this, the user flow below and its interfaces were designed.",
-          media: [{ src: "assets/images/9px-internship/brief.jpg", alt: "UX Test Buck user flow from destination setting to charging completed" }],
+          body: "This project designed the interface of a UX Test Buck at Hyundai Motor's own UX experience studio in Gangnam, Seoul, so visitors could experience Hyundai's next-generation infotainment system, Pleos Connect. Based on this, Our team design the user flow below and its interfaces.",
+          media: [{ src: "assets/images/9px-internship/brief-v2.jpg", alt: "UX Test Buck user flow from destination setting to charging completed" }],
         },
         {
           label: "What I Assisted",
