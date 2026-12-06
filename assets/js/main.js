@@ -57,7 +57,7 @@
         <div class="hero__text">
           <p class="hero__greeting">${esc(SITE.greeting)}</p>
           <h1 class="hero__name">${esc(SITE.name)}</h1>
-          <p class="hero__intro">${esc(SITE.intro)}</p>
+          <p class="hero__intro">${esc(SITE.intro).replace(/\n/g, "<br />")}</p>
           <div class="hero__links">
             ${(SITE.links || []).map((l) => `<a class="u-link" ${linkAttrs(l)}>${esc(l.label)}</a>`).join("")}
           </div>

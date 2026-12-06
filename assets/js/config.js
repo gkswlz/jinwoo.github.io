@@ -11,7 +11,7 @@ window.SITE = {
   greeting: "Hi! My name is",
   name: "Jinwoo Han",
   intro:
-    "I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````",
+    "With a background in industrial design and a focus on UX/UI, I explore digital experiences beyond conventional apps and websites.\nMy work spans mobility, robotics, and home appliances, where I design interfaces with an understanding of physical environments and diverse user contexts.\nI aim to create intuitive and visually refined experiences that seamlessly connect the physical and digital worlds.",
   profileImage: "assets/images/profile-v2.jpg",
 
   // 밑줄 링크 (Email / Linkedin)
