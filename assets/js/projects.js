@@ -136,7 +136,7 @@ window.PROJECTS = [
           label: "Interior",
           heading: "New Composition\nof Interior",
           body: "Seamless transition between Group and Personal modes. Swivel seats gather four passengers around a circular display, or turn them toward their own window for time alone.",
-          media: [{ src: "assets/images/haios/mode.jpg", alt: "Interior with four swivel seats around the circular display" }],
+          media: [{ src: "assets/images/haios/mode-switch-poster.jpg", video: "assets/videos/haios/mode-switch.mp4", alt: "Interior with four swivel seats around the circular display" }],
         },
         {
           label: "Interior",
@@ -173,21 +173,14 @@ window.PROJECTS = [
           heading: "AI Recommendations",
           body: "They can access Haios AI anytime through an AI button for activity-based recommendations and route adjustments.",
           media: [
-            {
-              template: "365fr 572fr",
-              rounded: true,
-              grid: [
-                { src: "assets/images/haios/ai-01.jpg", alt: "AI button and voice request" },
-                { src: "assets/images/haios/ai-02.jpg", alt: "AI recommending spots on the circular display" },
-              ],
-            },
+            { src: "assets/images/haios/explore-ai-poster.jpg", video: "assets/videos/haios/explore-ai.mp4", rounded: true, alt: "AI button, voice request and AI recommending spots on the circular display" },
           ],
         },
         {
           label: "Explore",
           heading: "Immersive Exploration",
           body: "They can seamlessly switch between 2D and 3D views to explore recommended locations more immersively, with real-time weather conditions and realistic views.",
-          media: [{ src: "assets/images/haios/explore.jpg", alt: "2D to 3D map on the circular display" }],
+          media: [{ src: "assets/images/haios/2d-to-3d-poster.jpg", video: "assets/videos/haios/2d-to-3d.mp4", alt: "2D to 3D map on the circular display" }],
         },
         {
           label: "Explore",
