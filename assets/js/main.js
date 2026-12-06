@@ -226,7 +226,7 @@
       <aside class="p-back-wrap"><a class="p-back" href="works.html">← All projects</a></aside>
       <article class="p-main">
         <figure class="p-hero">${mediaEl(d.hero ? { src: d.hero, alt: p.title } : { height: 538 })}</figure>
-        <header class="p-header">
+        <header class="p-header${d.description ? "" : " p-header--compact"}">
           <div class="p-header__intro">
             <div class="p-titles">
               <h1 class="p-title">${esc(p.title)}</h1>

@@ -1151,3 +1151,32 @@ video {
 .vbox.is-playing > img.vbox__poster {
   opacity: 0;
 }
+
+/* 설명 문단이 없는 상세 헤더 (예: 9px Internship) */
+.p-header--compact {
+  grid-template-columns: minmax(0, 1fr) 362px;
+  column-gap: 60px;
+  align-items: start;
+  padding-bottom: 40px;
+  border-bottom: 0.8px solid var(--line);
+}
+.p-header--compact .p-meta {
+  padding-top: 52px;
+}
+.p-header--compact .p-header__intro {
+  gap: 36px;
+}
+.p-header--compact .p-meta--intro {
+  padding-top: 0;
+}
+@media (max-width: 900px) {
+  .p-header--compact {
+    grid-template-columns: 1fr;
+  }
+  .p-header--compact .p-meta {
+    padding-top: 32px;
+  }
+  .p-header--compact .p-meta--intro {
+    padding-top: 0;
+  }
+}

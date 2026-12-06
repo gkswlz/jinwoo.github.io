@@ -51,8 +51,6 @@ window.PROJECTS = [
     detail: {
       hero: "assets/images/9px-internship/hero.jpg",
       subtitle: "Assisted motion and graphic design for Hyundai UX Studio Project",
-      description:
-        "I contributed as an intern and assistant designer to the Connect Test Buck and UX Validation Buck projects exhibited at Hyundai Motor's Gangnam UX Studio. I assisted with exhibition UI flows, design systems, UI design and motion design.",
       meta: [
         {
           label: "Note",
