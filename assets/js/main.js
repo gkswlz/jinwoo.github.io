@@ -133,7 +133,7 @@
   function renderWorks() {
     const grid = document.querySelector("[data-works]");
     if (!grid) return;
-    grid.innerHTML = PROJECTS.map(
+    grid.innerHTML = PROJECTS.filter((p) => !p.hidden).map(
       (p) => `
       <a class="w-card" href="${projectUrl(p)}">
         <div class="w-card__img"><img src="${esc(p.thumbnail)}" alt="${esc(p.title)}" loading="lazy" /></div>

@@ -202,9 +202,7 @@ window.PROJECTS = [
         "A calm flow for your busy life. FLOV is an AI co-pilot built into the vehicle’s IVI dashboard that helps people running a main job and a side business switch tasks and manage their unmanned store safely while on the move.",
       meta: [
         { label: "Date", value: "2024.09~2024.12" },
-        { label: "Project member", value: "Personal Project" },
-        { label: "Contribution", value: "Planning & Research 100%\nUXUI Design 100%" },
-        { label: "Project member", value: "Personal Project" },
+        { label: "Contribution", value: "Personal Project", note: "Planning & Research 100%\nUXUI Design 100%", full: true },
       ],
       sections: [
         {
@@ -230,8 +228,8 @@ window.PROJECTS = [
         },
         {
           label: "Visual Concept",
-          heading: "Seamless and Interactive",
-          body: "The AI Assistant of FLOV is inspired by the flexible movement and organic form of jellyfish. A jellyfish glides naturally with the flow without forcing direction, reflecting the role of an AI that gently accompanies the user throughout their day.",
+          heading: "Seamless\nand Interactive",
+          body: "The AI Assistant of FLOV is inspired by the flexible movement and organic form of jellyfish.\nA jellyfish glides naturally with the flow without forcing direction, reflecting the role of an AI that gently accompanies the user throughout their day.",
           media: [
             {
               template: "406fr 531fr",
@@ -280,10 +278,7 @@ window.PROJECTS = [
         {
           label: "Scenario 02",
           heading: "Voice-Based\nTask Management",
-          body: [
-            "What the user naturally says while driving is recognized by the AI in real time and automatically converted into to-do list items.",
-            "The generated tasks are instantly reflected in the calendar, allowing the schedule to be managed automatically.",
-          ],
+          body: "What the user naturally says while driving is recognized by the AI in real time and automatically converted into to-do list items. The generated tasks are instantly reflected in the calendar, allowing the schedule to be managed automatically.",
           media: [
             // 영상으로 바꾸려면: video: "assets/videos/flov/text-to-task.mp4"
             { src: "assets/images/flov/scenario-02a.jpg", video: "", rounded: true, alt: "Voice input on the IVI dashboard" },
@@ -343,12 +338,11 @@ window.PROJECTS = [
         },
         {
           label: "Branding",
-          heading: "Logo&Symbol",
+          heading: "Logo, Color & Type",
           body: "“Frame” as a unit of film, and “Frame” as a modular structure.\nThe symbol is inspired by the forms of horizontal rail modules.",
           media: [
             { src: "assets/images/frame/logo.jpg", alt: "FRA:ME logo and variations" },
-            { src: "assets/images/frame/symbol.jpg", alt: "FRA:ME symbol, app icon and rail module inspiration" },
-            { src: "assets/images/frame/brand.jpg", alt: "Typeface and color system" },
+            { src: "assets/images/frame/branding.jpg", alt: "Symbol, app icon, key colors and fonts" },
           ],
         },
         {
@@ -409,8 +403,7 @@ window.PROJECTS = [
         "An integrated creator platform that lets streamers manage the entire workflow within a single application—from pre-production and live broadcasting to post-stream analysis and clip uploads. With AI-powered analytics and automatic highlight detection, STRM supports multi-platform streaming and seamless management across broadcasting, analysis, and content generation.",
       meta: [
         { label: "Date", value: "2024.03~2024.06" },
-        { label: "Project member", value: "Team Project", full: true },
-        { label: "Contribution", value: "Sole UX/UI Designer", note: "Planning & Research 33% · UX/UI Design 100%", full: true },
+        { label: "Contribution", value: "Personal Project", note: "Planning & Research 100%\nUXUI Design 100%", full: true },
       ],
       sections: [
         {
@@ -441,15 +434,12 @@ window.PROJECTS = [
           label: "Branding",
           heading: "Logo, Color & Type",
           body: "The bracket symbol frames the stream like a broadcast screen. A vivid lime key color sits on a dark interface, with Strech Pro for the logotype and Pretendard for the UI.",
-          media: [{ src: "assets/images/strm/branding.jpg", alt: "Main logo, letter logo, symbols, key colors and fonts" }],
+          media: [{ src: "assets/images/strm/branding-v2.jpg", rounded: true, alt: "Main logo, letter logo, symbols, key colors and fonts" }],
         },
         {
           label: "Main Home",
           heading: "Home & Multistreaming",
-          body: [
-            "Easily check your scheduled broadcasts and past highlights right from the home screen.",
-            "Stream to multiple platforms simultaneously through multi-output settings — all within a single app.",
-          ],
+          body: "Easily check your scheduled broadcasts and past highlights right from the home screen.\nStream to multiple platforms simultaneously through multi-output settings\n— all within a single app.",
           media: [{ src: "assets/images/strm/home.jpg", rounded: true, alt: "Home screen, multistreaming and connected channels" }],
         },
         {
@@ -498,7 +488,7 @@ window.PROJECTS = [
     subtitle: "Team-Building Web Platform",
     role: "Team Project, Sole UXUI Designer",
     period: "2023.09~2025.02",
-    thumbnail: "assets/images/gongjakso/thumbnail.jpg",
+    thumbnail: "assets/images/gongjakso/thumbnail-v2.jpg",
     featured: false,
     detail: {
       hero: "assets/images/gongjakso/hero.jpg",
@@ -567,6 +557,7 @@ window.PROJECTS = [
   },
   {
     slug: "rei",
+    hidden: true, // Works 목록에서 숨김 (Figma Works 기준)
     title: "Rei",
     subtitle: "Modular system and UX scenarios for a leisure-assist robot",
     role: "Team Project, Sole UXUI Designer",
@@ -578,6 +569,7 @@ window.PROJECTS = [
   },
   {
     slug: "muve",
+    hidden: true, // Works 목록에서 숨김 (Figma Works 기준)
     title: "muve",
     subtitle: "Interaction platform for robotic appliances and small home robots",
     role: "Team Project, Industrial Designer",

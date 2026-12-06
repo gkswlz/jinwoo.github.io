@@ -1095,3 +1095,8 @@ video {
     transform: none;
   }
 }
+
+/* Works 페이지 배경 (Figma Works 프레임 #111111) */
+body[data-page="works"] {
+  --bg: #111111;
+}
