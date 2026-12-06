@@ -201,7 +201,7 @@ window.PROJECTS = [
       description:
         "A calm flow for your busy life. FLOV is an AI co-pilot built into the vehicle’s IVI dashboard that helps people running a main job and a side business switch tasks and manage their unmanned store safely while on the move.",
       meta: [
-        { label: "Date", value: "2024.09~2024.12" },
+        { label: "Date", value: "2025.09~2025.12" },
         { label: "Contribution", value: "Personal Project", note: "Planning & Research 100%\nUXUI Design 100%", full: true },
       ],
       sections: [
