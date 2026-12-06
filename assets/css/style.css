@@ -1100,3 +1100,10 @@ video {
 body[data-page="works"] {
   --bg: #111111;
 }
+
+.p-meta__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-top: 8px;
+}

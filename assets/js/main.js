@@ -249,7 +249,7 @@
             m.href
               ? `<a class="u-link p-meta__link" href="${esc(m.href)}" target="_blank" rel="noopener noreferrer">${nl2br(m.value)}</a>`
               : nl2br(m.value)
-          }${m.note ? `<span class="p-meta__note">${nl2br(m.note)}</span>` : ""}</dd></div>`
+          }${m.note ? `<span class="p-meta__note">${nl2br(m.note)}</span>` : ""}${m.links ? `<span class="p-meta__links">${m.links.map((l) => `<a class="u-link p-meta__link" href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join("")}</span>` : ""}</dd></div>`
       )
       .join("");
   }

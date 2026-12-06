@@ -48,7 +48,58 @@ window.PROJECTS = [
     thumbnail: "assets/images/9px-internship/thumbnail.jpg",
     cover: "assets/images/9px-internship/cover.jpg",
     featured: true,
-    detail: { ...PLACEHOLDER_DETAIL },
+    detail: {
+      hero: "assets/images/9px-internship/hero.jpg",
+      subtitle: "Assisted motion and graphic design for Hyundai UX Studio Project",
+      description:
+        "I contributed as an intern and assistant designer to the Connect Test Buck and UX Validation Buck projects exhibited at Hyundai Motor's Gangnam UX Studio. I assisted with exhibition UI flows, design systems, UI design and motion design.",
+      meta: [
+        {
+          label: "Note",
+          value: "Images replaced with official website materials for confidentiality.\nYou can check project information through the links below.",
+          links: [
+            { label: "UX Validation Buck ↗", href: "https://www.9px.co.kr/work/work_uxs_val.php" },
+            { label: "Pleos Connect ↗", href: "https://www.9px.co.kr/work/work_uxs_pleos.php" },
+          ],
+          intro: true,
+        },
+        { label: "Date", value: "2024.10 - 2025.04" },
+        { label: "Contribution", value: "UXUI Intern", note: "Assisted with UX/UI and motion design", full: true },
+      ],
+      sections: [
+        {
+          label: "Background",
+          heading: "9px × Hyundai\nMotor Company",
+          body: "Hyundai Motor Company partnered with 9px, a UX/UI design agency, to design the in-vehicle experiences exhibited at its Gangnam UX Studio — the Connect Test Buck and UX Validation Buck. I was working at 9px as a UX/UI intern at the time, which gave me the chance to join the project and support the team across UI flows, the design system and motion.",
+          media: [{ src: "assets/images/9px-internship/collaboration.jpg", alt: "Hyundai Motor Company commissions 9px; Jinwoo joined as a 9px UX/UI intern" }],
+        },
+        {
+          label: "Project Brief",
+          heading: "Pleos Connect\nat Hyundai UX Studio",
+          body: "This project designed the interface of a UX Test Buck at Hyundai Motor's own UX experience studio in Gangnam, Seoul, so visitors could experience Hyundai's next-generation infotainment system, Pleos Connect. Based on this, the user flow below and its interfaces were designed.",
+          media: [{ src: "assets/images/9px-internship/brief.jpg", alt: "UX Test Buck user flow from destination setting to charging completed" }],
+        },
+        {
+          label: "What I Assisted",
+          heading: "Assisting the\nDesign System",
+          body: "Supporting the designers, I designed and managed layouts, fonts, icons and a range of components for the IVI screens.",
+          media: [{ src: "assets/images/9px-internship/design-system.jpg", alt: "IVI design system: layout, font, color, icons and components" }],
+        },
+        {
+          label: "What I Assisted",
+          heading: "Graphic & Motion\nConcepts",
+          body: "I proposed various design concepts for the parking cluster animation, audio control guide animation, and weather panel graphics. Several of my designs were ultimately selected and implemented in the vehicle's displays.",
+          media: [
+            { src: "assets/images/9px-internship/motion-01.jpg", alt: "Parking cluster animation concepts" },
+            { src: "assets/images/9px-internship/motion-02.jpg", alt: "Audio control guide animation concepts" },
+            { src: "assets/images/9px-internship/motion-03.jpg", alt: "Charging, weather and OTT panel graphics" },
+          ],
+        },
+        {
+          media: [{ src: "assets/images/9px-internship/outro.jpg", alt: "UX Test Buck at Hyundai UX Studio" }],
+        },
+      ],
+    },
   },
   {
     slug: "haios",
