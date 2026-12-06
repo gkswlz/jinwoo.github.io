@@ -287,7 +287,7 @@ window.PROJECTS = [
               grid: [
                 { src: "assets/images/flov/concept-jellyfish.jpg", alt: "Jellyfish reference" },
                 // 영상으로 바꾸려면: video: "assets/videos/flov/orb.mp4"
-                { src: "assets/images/flov/concept-orb.jpg", video: "", alt: "FLOV AI assistant orb" },
+                { src: "assets/images/flov/orb-poster.jpg", video: "assets/videos/flov/orb.mp4", alt: "FLOV AI assistant orb" },
               ],
             },
           ],
@@ -309,7 +309,7 @@ window.PROJECTS = [
               grid: [
                 { src: "assets/images/flov/color-gradient-v2.jpg", alt: "FLOV gradient with four key colors" },
                 // 영상으로 바꾸려면: video: "assets/videos/flov/wave.mp4"
-                { src: "assets/images/flov/color-wave-v2.jpg", video: "", alt: "Deep-sea wave motion" },
+                { src: "assets/images/flov/wave-poster.jpg", video: "assets/videos/flov/wave.mp4", alt: "Deep-sea wave motion" },
               ],
             },
           ],
@@ -332,7 +332,7 @@ window.PROJECTS = [
           body: "What the user naturally says while driving is recognized by the AI in real time and automatically converted into to-do list items. The generated tasks are instantly reflected in the calendar, allowing the schedule to be managed automatically.",
           media: [
             // 영상으로 바꾸려면: video: "assets/videos/flov/text-to-task.mp4"
-            { src: "assets/images/flov/scenario-02a.jpg", video: "", rounded: true, alt: "Voice input on the IVI dashboard" },
+            { src: "assets/images/flov/text-to-task-poster.jpg", video: "assets/videos/flov/text-to-task.mp4", rounded: true, alt: "Voice input on the IVI dashboard" },
             { src: "assets/images/flov/scenario-02b.jpg", rounded: true, alt: "Voice input, task generation and daily to-do list" },
           ],
         },
