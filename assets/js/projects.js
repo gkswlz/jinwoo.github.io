@@ -77,7 +77,7 @@ window.PROJECTS = [
           heading: "Gen Z prefers loose connections.\nOur focus: outdoor leisure groups",
           body: "Loose connections center on being ‘apart yet together’: flexible relationships built around shared goals and needs, rather than emotional bonds or ongoing interaction. Among various social groups, we focused on outdoor leisure groups. These groups travel beyond the city to beaches, mountains, and ski resorts to enjoy leisure activities.",
           media: [
-            { src: "assets/images/haios/bg-cards.jpg", alt: "Spatial flexibility in mobility · Gen Z seeking socializing" },
+            { src: "assets/images/haios/bg-cards-v2.jpg", alt: "Spatial flexibility in mobility · Gen Z seeking socializing" },
             { src: "assets/images/haios/bg-diagram.jpg", alt: "Companion, purpose and needs map of outdoor leisure groups" },
           ],
         },
@@ -296,9 +296,9 @@ window.PROJECTS = [
               align: "center",
               rounded: true,
               grid: [
-                { src: "assets/images/flov/scenario-03-mobile.jpg", alt: "Store control on mobile" },
+                { src: "assets/images/flov/scenario-03-mobile-v2.jpg", alt: "Store control on mobile" },
                 // 피그마의 흰색 빈 박스 — 이미지/영상이 정해지면 src 또는 video 를 넣으세요
-                { ratio: "504 / 459", color: "#ffffff" },
+                { src: "assets/images/flov/scenario-03-photo.jpg", alt: "Store owner checking the store on a phone" },
               ],
             },
           ],
@@ -418,8 +418,8 @@ window.PROJECTS = [
               template: "478fr 459fr",
               rounded: true,
               grid: [
-                { src: "assets/images/strm/research.jpg", alt: "Interview quotes from three streamers" },
-                { src: "assets/images/strm/research-2.jpg", alt: "" },
+                { src: "assets/images/strm/research-v2.jpg", alt: "Interview quotes from three streamers" },
+                { src: "assets/images/strm/research-2-v2.jpg", alt: "Streamer setting up a live broadcast" },
               ],
             },
           ],
