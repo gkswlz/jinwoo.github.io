@@ -223,7 +223,7 @@ window.PROJECTS = [
           label: "Process",
           heading: "Working Process",
           body: "From paper prototypes and user tests around a round table to the final circular-display mockup shown at the exhibition.",
-          media: [{ src: "assets/images/haios/process.jpg", alt: "Working process photos" }],
+          media: [{ src: "assets/images/haios/process-v2.jpg", alt: "Working process photos" }],
         },
       ],
     },
