@@ -500,7 +500,70 @@ window.PROJECTS = [
     period: "2023.09~2025.02",
     thumbnail: "assets/images/gongjakso/thumbnail.jpg",
     featured: false,
-    detail: { ...PLACEHOLDER_DETAIL },
+    detail: {
+      hero: "assets/images/gongjakso/hero.jpg",
+      subtitle: "Team-Building Web Platform",
+      description:
+        "Designed end-to-end UX/UI for a web platform supporting side-project and competition team formation.\nWorked with frontend, backend, and planning teams, gaining hands-on communication experience with developers and officially launched the project.",
+      meta: [
+        { label: "Date", value: "2023.09~2025.02" },
+        { label: "Project member", value: "Team Project (10) · 1 Plan, 4 FE, 4 BE, 1 UX/UI", full: true },
+        { label: "Contribution", value: "Sole UX/UI Designer", note: "UX/UI Design 100%", full: true },
+      ],
+      sections: [
+        {
+          label: "Branding",
+          heading: "Logo, Color & Type",
+          body: "A single-stroke symbol drawn from the Korean name sits beside a bold blue wordmark. A blue-to-sky key palette with mint, violet and pink accents, Pretendard and The Jamsil for type, and a set of 3D Blender icons give the service a friendly, approachable tone.",
+          media: [{ src: "assets/images/gongjakso/branding.jpg", rounded: true, alt: "Logo, key colors, typography and 3D icons" }],
+        },
+        {
+          label: "Main Page",
+          heading: "Every Core Feature\nat a Glance",
+          body: [
+            "The main page lets visitors explore Gongjakso's core features at a glance.",
+            "Log-in and contest browsing CTAs come first, so users can start right away the moment they land on the site.",
+          ],
+          media: [{ src: "assets/images/gongjakso/main.jpg", rounded: true, alt: "Main page with feature introductions" }],
+        },
+        {
+          label: "Searching Team",
+          heading: "Find a Team,\nApply in One Page",
+          body: [
+            "The contest post page gathers every team-recruiting post written by team leaders in one place.",
+            "Open roles, headcount, days left and scraps are visible at a glance, and posts can be filtered by area and sort order. Applications — role, reason and portfolio — are written right on the same page.",
+          ],
+          media: [{ src: "assets/images/gongjakso/post.jpg", rounded: true, alt: "Contest post list, post detail and application flow" }],
+        },
+        {
+          label: "Surfing",
+          heading: "Browse Every\nContest at Once",
+          body: [
+            "No contest that fits you yet? The contest list shows contests across Korea in one feed — scroll through deadlines and posters quickly.",
+            "Open a contest to see its details and the teams recruiting for it, or start building your own team first.",
+          ],
+          media: [{ src: "assets/images/gongjakso/list.jpg", rounded: true, alt: "Contest list, contest detail and team creation" }],
+        },
+        {
+          label: "My Portfolio",
+          heading: "Build a Portfolio\nin Minutes",
+          body: "On My Page, users can create a portfolio directly on Gongjakso by entering their info, or register one they already have as a PDF or Notion link. The portfolio is delivered to the team leader along with the applied role and reason.",
+          media: [{ src: "assets/images/gongjakso/portfolio.jpg", rounded: true, alt: "My Page portfolio creation flow" }],
+        },
+        {
+          label: "Team Manage",
+          heading: "Manage Your Team\nand Applicants",
+          body: "Team leaders check their recruiting status, review each applicant's application and portfolio, and pick members. Joined, not selected and pending states are shown at a glance — and applicants see the leader's decision right away.",
+          media: [{ src: "assets/images/gongjakso/team.jpg", rounded: true, alt: "Team management and applicant status" }],
+        },
+        {
+          label: "Design System",
+          heading: "One System,\nEvery Screen",
+          body: "Every desktop and mobile screen was rebuilt on a shared component library — navigation, buttons, forms, cards, lists and status chips organized by category, with desktop and mobile versions side by side.",
+          media: [{ height: 538, rounded: true, link: { href: "", label: "Go to Design System File ↗" } }],
+        },
+      ],
+    },
   },
   {
     slug: "rei",

@@ -609,7 +609,7 @@ video {
 
 /* 본문 섹션 */
 .p-section {
-  margin-top: 110px;
+  margin-top: 150px;
 }
 .p-main .p-section > * + * {
   margin-top: 20px;
@@ -887,7 +887,7 @@ video {
 
 /* 다음 프로젝트 */
 .p-next {
-  margin: 110px 0 0;
+  margin: 150px 0 0;
   padding: 48px 0 140px;
   border-top: 0.8px solid var(--line);
 }
