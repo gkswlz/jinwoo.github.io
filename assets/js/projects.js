@@ -46,7 +46,7 @@ window.PROJECTS = [
     role: "Team Project, Assistant Designer",
     period: "2024.10 - 2025.04",
     thumbnail: "assets/images/9px-internship/thumbnail.jpg",
-    cover: "assets/images/9px-internship/cover.jpg",
+    cover: "assets/images/9px-internship/cover-v2.jpg",
     featured: true,
     detail: {
       hero: "assets/images/9px-internship/hero.jpg",
@@ -108,7 +108,7 @@ window.PROJECTS = [
     role: "Team Project, UXUI Designer",
     period: "2026.03~2026.10",
     thumbnail: "assets/images/haios/thumbnail.jpg",
-    cover: "assets/images/haios/cover.jpg",
+    cover: "assets/images/haios/cover-v2.jpg",
     featured: true,
     detail: {
       hero: "assets/images/haios/hero.jpg",
@@ -237,7 +237,7 @@ window.PROJECTS = [
     role: "Personal Project",
     period: "2025.09~2025.12",
     thumbnail: "assets/images/flov/thumbnail.jpg",
-    cover: "assets/images/flov/cover.jpg",
+    cover: "assets/images/flov/cover-v2.jpg",
     featured: true,
     detail: {
       hero: "assets/images/flov/hero.jpg",
@@ -360,7 +360,7 @@ window.PROJECTS = [
     role: "Team Project, Sole UXUI Designer",
     period: "2025.09~2025.12",
     thumbnail: "assets/images/frame/thumbnail.jpg",
-    cover: "assets/images/frame/cover.jpg",
+    cover: "assets/images/frame/cover-v2.jpg",
     featured: true,
     detail: {
       hero: "assets/images/frame/hero.jpg",
@@ -438,7 +438,7 @@ window.PROJECTS = [
     role: "Personal Project",
     period: "2024.03~2024.06",
     thumbnail: "assets/images/strm/thumbnail.jpg",
-    cover: "assets/images/strm/cover.jpg",
+    cover: "assets/images/strm/cover-v2.jpg",
     featured: true,
     detail: {
       hero: "assets/images/strm/hero.jpg",
@@ -607,7 +607,7 @@ window.PROJECTS = [
     role: "Team Project, Sole UXUI Designer",
     period: "2025.05 - 2025.10",
     thumbnail: "assets/images/rei/thumbnail.jpg",
-    cover: "assets/images/rei/cover.jpg",
+    cover: "assets/images/rei/cover-v2.jpg",
     featured: true,
     detail: { ...PLACEHOLDER_DETAIL },
   },

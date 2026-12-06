@@ -12,15 +12,14 @@ window.SITE = {
   name: "Jinwoo Han",
   intro:
     "I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````I’m~````",
-  profileImage: "assets/images/profile.jpg",
+  profileImage: "assets/images/profile-v2.jpg",
 
-  // 밑줄 링크 (Email / Linkedin / Resume)
+  // 밑줄 링크 (Email / Linkedin)
   // label: 화면에 보이는 글자, url: 이동할 주소
   // newTab: true 면 새 탭에서 열림
   links: [
     { label: "Email↗", url: "mailto:jinhanwoo3_@naver.com", newTab: false },
     { label: "Linkedin ↗", url: "https://www.linkedin.com/in/jinwoo-han-gkswlz0320", newTab: true },
-    { label: "Resume ↗", url: "assets/files/resume.pdf", newTab: true },
   ],
 
   // 상단 헤더 메뉴
