@@ -76,7 +76,7 @@ window.PROJECTS = [
         {
           label: "Project Brief",
           heading: "Pleos Connect\nat Hyundai UX Studio",
-          body: "This project designed the interface of a UX Test Buck at Hyundai Motor's own UX experience studio in Gangnam, Seoul, so visitors could experience Hyundai's next-generation infotainment system, Pleos Connect. Based on this, Our team design the user flow below and its interfaces.",
+          body: "This project designed the interface of a UX Test Buck at Hyundai Motor's own UX experience studio in Gangnam, Seoul, so visitors could experience Hyundai's next-generation infotainment system, Pleos Connect. Based on this, our team designed the user flow below and its interfaces.",
           media: [{ src: "assets/images/9px-internship/brief-v2.jpg", alt: "UX Test Buck user flow from destination setting to charging completed" }],
         },
         {
