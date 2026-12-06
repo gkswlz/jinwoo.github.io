@@ -515,7 +515,7 @@ window.PROJECTS = [
           label: "Branding",
           heading: "Logo, Color & Type",
           body: "A single-stroke symbol drawn from the Korean name sits beside a bold blue wordmark. A blue-to-sky key palette with mint, violet and pink accents, Pretendard and The Jamsil for type, and a set of 3D Blender icons give the service a friendly, approachable tone.",
-          media: [{ src: "assets/images/gongjakso/branding.jpg", rounded: true, alt: "Logo, key colors, typography and 3D icons" }],
+          media: [{ src: "assets/images/gongjakso/branding.jpg", alt: "Main logo, letter logo, symbols, key colors and fonts" }],
         },
         {
           label: "Main Page",
@@ -531,7 +531,7 @@ window.PROJECTS = [
           heading: "Find a Team,\nApply in One Page",
           body: [
             "The contest post page gathers every team-recruiting post written by team leaders in one place.",
-            "Open roles, headcount, days left and scraps are visible at a glance, and posts can be filtered by area and sort order. Applications — role, reason and portfolio — are written right on the same page.",
+            "Open roles, headcount, days left and scraps are visible at a glance, and posts can be filtered by area and sort order.\nApplications — role, reason and portfolio — are written right on the same page.",
           ],
           media: [{ src: "assets/images/gongjakso/post.jpg", rounded: true, alt: "Contest post list, post detail and application flow" }],
         },
@@ -560,7 +560,7 @@ window.PROJECTS = [
           label: "Design System",
           heading: "One System,\nEvery Screen",
           body: "Every desktop and mobile screen was rebuilt on a shared component library — navigation, buttons, forms, cards, lists and status chips organized by category, with desktop and mobile versions side by side.",
-          media: [{ height: 538, rounded: true, link: { href: "", label: "Go to Design System File ↗" } }],
+          media: [{ height: 538, rounded: true, link: { href: "https://www.figma.com/design/wHsHA04e3YzO0MDop2KAsz/gongjakso-UI-Kit--Community-?node-id=0-1&t=WfpxtMhjWQOYZrg0-1", label: "Go to Design System File ↗" } }],
         },
       ],
     },
