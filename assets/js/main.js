@@ -157,7 +157,8 @@
     const vsrc = m.video || (/\.(mp4|webm|mov)$/i.test(m.src) ? m.src : "");
     if (vsrc) {
       const poster = m.video && m.src ? ` poster="${esc(m.src)}"` : "";
-      return `<video class="${cls}" src="${esc(vsrc)}"${poster} autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback></video>`;
+      const pimg = m.video && m.src ? `<img class="vbox__poster" src="${esc(m.src)}" alt="" aria-hidden="true" />` : "";
+      return `<span class="vbox${pimg ? "" : " is-playing"}"><video class="${cls}" src="${esc(vsrc)}"${poster} autoplay muted loop playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback></video>${pimg}</span>`;
     }
     return `<img class="${cls}" src="${esc(m.src)}" alt="${esc(m.alt || "")}" loading="lazy" />`;
   }
@@ -289,6 +290,13 @@
     };
     vids.forEach((v) => {
       v.setAttribute("muted", "");
+      // 실제로 재생되기 시작하면 포스터를 걷어냄 (재생 차단 시엔 포스터가 남아 기본 재생 버튼이 보이지 않음)
+      const box = v.closest(".vbox");
+      if (box) {
+        const on = () => box.classList.add("is-playing");
+        v.addEventListener("playing", on);
+        v.addEventListener("timeupdate", () => v.currentTime > 0 && on(), { once: true });
+      }
       tryPlay(v);
       v.addEventListener("pause", () => { if (!document.hidden) tryPlay(v); });
     });
@@ -297,7 +305,7 @@
       vids.forEach((v) => io.observe(v));
     }
     const kick = () => vids.forEach(tryPlay);
-    ["touchstart", "scroll", "click"].forEach((ev) => window.addEventListener(ev, kick, { passive: true, once: true }));
+    ["touchstart", "pointerdown", "keydown", "wheel", "scroll", "click"].forEach((ev) => window.addEventListener(ev, kick, { passive: true, once: true }));
     document.addEventListener("visibilitychange", () => { if (!document.hidden) kick(); });
   }
 
