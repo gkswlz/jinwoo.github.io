@@ -688,8 +688,8 @@ video {
   height: 38px;
   padding: 0 14px;
   border-radius: 10px;
-  background: #cdff00;
-  color: #000;
+  background: var(--btn-bg, #cdff00);
+  color: var(--btn-fg, #000);
   font-family: var(--font-body);
   font-weight: 600;
   font-size: 12.6px;
@@ -698,7 +698,7 @@ video {
   transition: background 0.2s ease, transform 0.2s ease;
 }
 .b-link-btn:hover {
-  background: #e6ff7f;
+  background: var(--btn-hover, #e6ff7f);
   transform: translateY(-1px);
 }
 @media (max-width: 640px) {

@@ -193,7 +193,7 @@
     const mw = b.maxWidth ? ` style="max-width:${esc(b.maxWidth)};margin-left:auto;margin-right:auto"` : "";
     const lk = b.link
       ? b.link.href
-        ? `<a class="b-link-btn" href="${esc(b.link.href)}" target="_blank" rel="noopener">${esc(b.link.label)}</a>`
+        ? `<a class="b-link-btn" href="${esc(b.link.href)}" target="_blank" rel="noopener"${b.link.bg ? ` style="--btn-bg:${esc(b.link.bg)};--btn-fg:${esc(b.link.color || "#fff")};--btn-hover:${esc(b.link.hover || b.link.bg)}"` : ""}>${esc(b.link.label)}</a>`
         : `<a class="b-link-btn" aria-disabled="true">${esc(b.link.label)}</a>`
       : "";
     return `<figure class="b-image${b.rounded ? " is-rounded" : ""}${b.link ? " has-link" : ""}"${mw}>${mediaEl(b)}${lk}${b.caption ? `<figcaption>${nl2br(b.caption)}</figcaption>` : ""}</figure>`;

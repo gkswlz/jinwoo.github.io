@@ -560,7 +560,7 @@ window.PROJECTS = [
           label: "Design System",
           heading: "One System,\nEvery Screen",
           body: "Every desktop and mobile screen was rebuilt on a shared component library — navigation, buttons, forms, cards, lists and status chips organized by category, with desktop and mobile versions side by side.",
-          media: [{ src: "assets/images/gongjakso/design-system.jpg", rounded: true, alt: "Gongjakso UI Kit file cover", link: { href: "https://www.figma.com/design/wHsHA04e3YzO0MDop2KAsz/gongjakso-UI-Kit--Community-?node-id=0-1&t=WfpxtMhjWQOYZrg0-1", label: "Go to Design System File ↗" } }],
+          media: [{ src: "assets/images/gongjakso/design-system-v2.jpg", rounded: true, alt: "Gongjakso UI Kit file cover", link: { href: "https://www.figma.com/design/wHsHA04e3YzO0MDop2KAsz/gongjakso-UI-Kit--Community-?node-id=0-1&t=WfpxtMhjWQOYZrg0-1", label: "Go to Design System File ↗", bg: "#0054FF", color: "#FFFFFF", hover: "#3477FF" } }],
         },
       ],
     },
