@@ -256,9 +256,9 @@ window.PROJECTS = [
             {
               align: "bottom",
               grid: [
-                { src: "assets/images/flov/color-gradient.jpg", alt: "FLOV gradient with four key colors" },
+                { src: "assets/images/flov/color-gradient-v2.jpg", alt: "FLOV gradient with four key colors" },
                 // 영상으로 바꾸려면: video: "assets/videos/flov/wave.mp4"
-                { src: "assets/images/flov/color-wave.jpg", video: "", alt: "Deep-sea wave motion" },
+                { src: "assets/images/flov/color-wave-v2.jpg", video: "", alt: "Deep-sea wave motion" },
               ],
             },
           ],
@@ -505,7 +505,7 @@ window.PROJECTS = [
           label: "Branding",
           heading: "Logo, Color & Type",
           body: "A single-stroke symbol drawn from the Korean name sits beside a bold blue wordmark. A blue-to-sky key palette with mint, violet and pink accents, Pretendard and The Jamsil for type, and a set of 3D Blender icons give the service a friendly, approachable tone.",
-          media: [{ src: "assets/images/gongjakso/branding.jpg", alt: "Main logo, letter logo, symbols, key colors and fonts" }],
+          media: [{ src: "assets/images/gongjakso/branding-v2.jpg", alt: "Main logo, letter logo, symbols, key colors and fonts" }],
         },
         {
           label: "Main Page",
