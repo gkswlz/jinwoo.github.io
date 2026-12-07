@@ -176,7 +176,8 @@
         }</figure>`;
       const cls = `b-grid${b.ratio ? " b-grid--fixed" : ""}${b.grid.some((m) => m.caption) ? " b-grid--cap" : ""}${b.rounded ? " is-rounded" : ""}`;
       const al = b.align ? `align-items:${b.align === "bottom" ? "end" : b.align === "center" ? "center" : "start"};` : "";
-      return `<div class="${cls}" style="${tpl}${al}">${b.grid
+      const mt = b.mt ? `margin-top:${esc(b.mt)};` : "";
+      return `<div class="${cls}" style="${tpl}${al}${mt}">${b.grid
         .map(fig)
         .join("")}</div>`;
     }

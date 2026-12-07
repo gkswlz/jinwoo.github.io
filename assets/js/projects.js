@@ -400,10 +400,11 @@ window.PROJECTS = [
           media: [
             {
               template: "332fr 605fr",
+              align: "center",
               rounded: true,
               grid: [
-                { src: "assets/images/frame/scenario-01a.jpg", alt: "Home screen" },
-                { src: "assets/images/frame/scenario-01b.jpg", alt: "Purpose selection and recommended layout" },
+                { src: "assets/images/frame/onboarding-poster.jpg", video: "assets/videos/frame/onboarding.mp4", alt: "Home to purpose selection and recommended layout" },
+                { src: "assets/images/frame/scenario-01-panel.jpg", alt: "Find a PBV, purpose selection and recommended layout screens" },
               ],
             },
           ],
@@ -412,7 +413,27 @@ window.PROJECTS = [
           label: "UX Scenario 02",
           heading: "Customize Your\nPBV Layout",
           body: "Adjust module packages, partitions, and seating to your liking. You can also swap individual modules within each package.",
-          media: [{ src: "assets/images/frame/scenario-02.jpg", rounded: true, alt: "Packages, walls and seats customization screens" }],
+          media: [
+            {
+              template: "332fr 605fr",
+              align: "center",
+              rounded: true,
+              grid: [
+                { src: "assets/images/frame/wall-move-poster.jpg", video: "assets/videos/frame/wall-move.mp4", alt: "Switching from packages to walls and moving the partition" },
+                { src: "assets/images/frame/scenario-02-panel-a.jpg", alt: "Packages and walls customization screens" },
+              ],
+            },
+            {
+              template: "332fr 605fr",
+              align: "center",
+              mt: "45px",
+              rounded: true,
+              grid: [
+                { src: "assets/images/frame/seat-ip-poster.jpg", video: "assets/videos/frame/seat-ip.mp4", alt: "Adjusting seats and the passenger-side IP" },
+                { src: "assets/images/frame/scenario-02-panel-b.jpg", alt: "Seats and IP/passenger customization screens" },
+              ],
+            },
+          ],
         },
         {
           label: "UX Scenario 03",
