@@ -216,7 +216,7 @@ window.PROJECTS = [
                 { src: "assets/images/haios/personal-03.jpg", alt: "Swivel seat in personal mode", caption: "Swivel Seat in Personal Mode" },
               ],
             },
-            { src: "assets/images/haios/personal-01.jpg", rounded: true, alt: "Window UI in personal mode" },
+            { src: "assets/images/haios/personal-mode-poster.jpg", video: "assets/videos/haios/personal-mode.mp4", rounded: true, alt: "Window UI in personal mode" },
           ],
         },
         {
