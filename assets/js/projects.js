@@ -571,6 +571,12 @@ window.PROJECTS = [
           media: [{ src: "assets/images/gongjakso/branding-v2.jpg", alt: "Main logo, letter logo, symbols, key colors and fonts" }],
         },
         {
+          label: "Design System",
+          heading: "One System,\nEvery Screen",
+          body: "Every desktop and mobile screen was rebuilt on a shared component library — navigation, buttons, forms, cards, lists and status chips organized by category, with desktop and mobile versions side by side.",
+          media: [{ src: "assets/images/gongjakso/design-system-v2.jpg", rounded: true, alt: "Gongjakso UI Kit file cover", link: { href: "https://www.figma.com/design/wHsHA04e3YzO0MDop2KAsz/gongjakso-UI-Kit--Community-?node-id=0-1&t=WfpxtMhjWQOYZrg0-1", label: "Go to Design System File ↗", bg: "#0054FF", color: "#FFFFFF", hover: "#3477FF" } }],
+        },
+        {
           label: "Main Page",
           heading: "Every Core Feature\nat a Glance",
           body: [
@@ -608,12 +614,6 @@ window.PROJECTS = [
           heading: "Manage Your Team\nand Applicants",
           body: "Team leaders check their recruiting status, review each applicant's application and portfolio, and pick members. Joined, not selected and pending states are shown at a glance — and applicants see the leader's decision right away.",
           media: [{ src: "assets/images/gongjakso/team.jpg", rounded: true, alt: "Team management and applicant status" }],
-        },
-        {
-          label: "Design System",
-          heading: "One System,\nEvery Screen",
-          body: "Every desktop and mobile screen was rebuilt on a shared component library — navigation, buttons, forms, cards, lists and status chips organized by category, with desktop and mobile versions side by side.",
-          media: [{ src: "assets/images/gongjakso/design-system-v2.jpg", rounded: true, alt: "Gongjakso UI Kit file cover", link: { href: "https://www.figma.com/design/wHsHA04e3YzO0MDop2KAsz/gongjakso-UI-Kit--Community-?node-id=0-1&t=WfpxtMhjWQOYZrg0-1", label: "Go to Design System File ↗", bg: "#0054FF", color: "#FFFFFF", hover: "#3477FF" } }],
         },
       ],
     },
